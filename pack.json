@@ -1,0 +1,1720 @@
+{
+  "name": "Collegio San Laurette",
+  "version": "a60794eb12df",
+  "minecraft": "1.20.1",
+  "forge": "47.4.10",
+  "files": [
+    {
+      "projectID": 938917,
+      "fileID": 7164863,
+      "name": "accessories-neoforge-1.0.0-beta.48+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7164/863/accessories-neoforge-1.0.0-beta.48%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1091339,
+      "fileID": 9640602,
+      "name": "alltheleaks-1.1.6-1.20.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9640/602/alltheleaks-1.1.6-1.20.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 896746,
+      "fileID": 8657397,
+      "name": "amendments-1.20-2.2.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8657/397/amendments-1.20-2.2.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 1470115,
+      "fileID": 8252794,
+      "name": "ApricityUI-forge-1.20.1-1.1.6-dev.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8252/794/ApricityUI-forge-1.20.1-1.1.6-dev.jar",
+      "required": true
+    },
+    {
+      "projectID": 419699,
+      "fileID": 5137938,
+      "name": "architectury-9.2.14-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 841890,
+      "fileID": 5176879,
+      "name": "athena-forge-1.20.1-3.1.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 911202,
+      "fileID": 8798492,
+      "name": "Axiom-6.0.5-for-MC1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8798/492/Axiom-6.0.5-for-MC1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 949555,
+      "fileID": 7338200,
+      "name": "BadOptimizations-2.4.1-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7338/200/BadOptimizations-2.4.1-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 633252,
+      "fileID": 4781709,
+      "name": "beautify-2.0.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4781/709/beautify-2.0.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 623373,
+      "fileID": 4550371,
+      "name": "bendy-lib-forge-4.0.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4550/371/bendy-lib-forge-4.0.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 228525,
+      "fileID": 7612389,
+      "name": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7612/389/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "required": true
+    },
+    {
+      "projectID": 353928,
+      "fileID": 7612402,
+      "name": "BotanyPots-Forge-1.20.1-13.0.43.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7612/402/BotanyPots-Forge-1.20.1-13.0.43.jar",
+      "required": true
+    },
+    {
+      "projectID": 682644,
+      "fileID": 4621366,
+      "name": "bushierflowers-0.0.3-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4621/366/bushierflowers-0.0.3-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 350464,
+      "fileID": 7529012,
+      "name": "Chimes-v2.1.1-1.20.1-Forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7529/12/Chimes-v2.1.1-1.20.1-Forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 456956,
+      "fileID": 5813138,
+      "name": "chipped-forge-1.20.1-3.0.7.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar",
+      "required": true
+    },
+    {
+      "projectID": 231095,
+      "fileID": 7620767,
+      "name": "chisels-and-bits-forge-20.1.20.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7620/767/chisels-and-bits-forge-20.1.20.jar",
+      "required": true
+    },
+    {
+      "projectID": 1743441,
+      "fileID": 9345399,
+      "name": "Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9345/399/Cinematic%20Interaction-Forge-1.20.1-0.18.30.jar",
+      "required": true
+    },
+    {
+      "projectID": 331936,
+      "fileID": 7476570,
+      "name": "citadel-2.6.3-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7476/570/citadel-2.6.3-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 348521,
+      "fileID": 5729105,
+      "name": "cloth-config-11.1.136-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 256717,
+      "fileID": 5278538,
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 251244,
+      "fileID": 8862943,
+      "name": "CMDCam_FORGE_v2.2.1_mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8862/943/CMDCam_FORGE_v2.2.1_mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1060147,
+      "fileID": 5788546,
+      "name": "cnpcs_contentback_1.2.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5788/546/cnpcs_contentback_1.2.3.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "collegio_aesthetics-1.4.1.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6bf43bdbfabdfd4607a8d0aa961c8d9894a85c9d.jar",
+      "sha1": "6bf43bdbfabdfd4607a8d0aa961c8d9894a85c9d",
+      "size": 306554,
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "collegio_healthcare-1.3.1.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d976ea503561b920f6809e56e3b91a1264759473.jar",
+      "sha1": "d976ea503561b920f6809e56e3b91a1264759473",
+      "size": 608697,
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "collegio_hud-forge-1.20.1-2.4.3.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/90e56c77e76154430b2267f1030e27103b7f5547.jar",
+      "sha1": "90e56c77e76154430b2267f1030e27103b7f5547",
+      "size": 18223379,
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "collegio_menu-1.3.0.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a7f95ebe60467d45d4ddb56e922308b9fd4c99cd.jar",
+      "sha1": "a7f95ebe60467d45d4ddb56e922308b9fd4c99cd",
+      "size": 17921555,
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "collegio_tweaks-1.26.0.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c67b05990b667c94952aa1161361b50ce0b6971d.jar",
+      "sha1": "c67b05990b667c94952aa1161361b50ce0b6971d",
+      "size": 2536639,
+      "required": true
+    },
+    {
+      "projectID": 890127,
+      "fileID": 8367974,
+      "name": "Connector-1.0.0-beta.49+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8367/974/Connector-1.0.0-beta.49%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 531351,
+      "fileID": 5981334,
+      "name": "continuity-3.0.0+1.20.1.forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5981/334/continuity-3.0.0%2b1.20.1.forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 250398,
+      "fileID": 4646682,
+      "name": "Controlling-forge-1.20.1-12.0.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 237749,
+      "fileID": 5096038,
+      "name": "coroutil-forge-1.20.1-1.3.7.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5096/38/coroutil-forge-1.20.1-1.3.7.jar",
+      "required": true
+    },
+    {
+      "projectID": 630406,
+      "fileID": 7211080,
+      "name": "CosmeticArmours - 1.5.3.1 - 1.20.1 - Forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7211/80/CosmeticArmours%20-%201.5.3.1%20-%201.20.1%20-%20Forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 825733,
+      "fileID": 5512563,
+      "name": "cozy_home-3.0.4-forge-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5512/563/cozy_home-3.0.4-forge-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 239197,
+      "fileID": 7772873,
+      "name": "CraftTweaker-forge-1.20.1-14.0.60.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7772/873/CraftTweaker-forge-1.20.1-14.0.60.jar",
+      "required": true
+    },
+    {
+      "projectID": 257814,
+      "fileID": 8304882,
+      "name": "CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8304/882/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 309927,
+      "fileID": 6418456,
+      "name": "curios-forge-5.14.1+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1052708,
+      "fileID": 8414335,
+      "name": "CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8414/335/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "required": true
+    },
+    {
+      "projectID": 362528,
+      "fileID": 5089406,
+      "name": "decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5089/406/decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 1790227,
+      "fileID": 9551297,
+      "name": "diegesis-forge-1.20.1-1.0.0-beta.7.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9551/297/diegesis-forge-1.20.1-1.0.0-beta.7.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "diet-forge-2.1.1+1.20.1.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c5f5d5980803259931dfa62236e888fb08ecf70a.jar",
+      "sha1": "c5f5d5980803259931dfa62236e888fb08ecf70a",
+      "size": 368483,
+      "required": true
+    },
+    {
+      "projectID": 843344,
+      "fileID": 7917126,
+      "name": "DustyDecorations_1.20.1Forge_V1.13.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7917/126/DustyDecorations_1.20.1Forge_V1.13.jar",
+      "required": true
+    },
+    {
+      "projectID": 335493,
+      "fileID": 7546908,
+      "name": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7546/908/dynamic-fps-3.11.4%2bminecraft-1.20.0-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 908741,
+      "fileID": 5681725,
+      "name": "embeddium-0.3.31+mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2bmc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 403422,
+      "fileID": 4632460,
+      "name": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4632/460/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 844662,
+      "fileID": 8063556,
+      "name": "entity_model_features-3.2.4-1.20.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8063/556/entity_model_features-3.2.4-1.20.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 568563,
+      "fileID": 7930617,
+      "name": "entity_texture_features_1.20.1-forge-7.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7930/617/entity_texture_features_1.20.1-forge-7.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 448233,
+      "fileID": 9100267,
+      "name": "entityculling-forge-1.11.3-mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9100/267/entityculling-forge-1.11.3-mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 405076,
+      "fileID": 8049910,
+      "name": "epic-fight-20.14.17-mc1.20.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8049/910/epic-fight-20.14.17-mc1.20.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 509041,
+      "fileID": 7756534,
+      "name": "epic-knights-1.20.1-forge-10.11.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7756/534/epic-knights-1.20.1-forge-10.11.jar",
+      "required": true
+    },
+    {
+      "projectID": 1273535,
+      "fileID": 8419887,
+      "name": "EquDecoMod-1.20.1-v3.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8419/887/EquDecoMod-1.20.1-v3.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 898118,
+      "fileID": 6414975,
+      "name": "evenmoreinstruments-1.20-1.20.1-6.1.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6414/975/evenmoreinstruments-1.20-1.20.1-6.1.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 538149,
+      "fileID": 4620037,
+      "name": "EverlastingSkins-1.20.1-1.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4620/37/EverlastingSkins-1.20.1-1.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 1207005,
+      "fileID": 8032489,
+      "name": "exposure_polaroid-forge-1.20.1-1.1.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8032/489/exposure_polaroid-forge-1.20.1-1.1.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 871755,
+      "fileID": 7644202,
+      "name": "exposure-forge-1.20.1-1.9.14.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7644/202/exposure-forge-1.20.1-1.9.14.jar",
+      "required": true
+    },
+    {
+      "projectID": 889079,
+      "fileID": 6885853,
+      "name": "fabric-api-0.92.6+1.11.14+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6885/853/fabric-api-0.92.6%2b1.11.14%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1537163,
+      "fileID": 8976588,
+      "name": "fancytabsections-6.2.3-FORGE-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8976/588/fancytabsections-6.2.3-FORGE-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 579564,
+      "fileID": 4702176,
+      "name": "fantasyfurniture-1.20.1-9.0.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4702/176/fantasyfurniture-1.20.1-9.0.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 398521,
+      "fileID": 8765179,
+      "name": "FarmersDelight-1.20.1-1.3.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 904356,
+      "fileID": 8905301,
+      "name": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8905/301/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 1123041,
+      "fileID": 8497803,
+      "name": "faunify-forge-1.20.1-1.3.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8497/803/faunify-forge-1.20.1-1.3.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 429235,
+      "fileID": 4810975,
+      "name": "ferritecore-6.0.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 998830,
+      "fileID": 8346024,
+      "name": "filters-forge-1.1.0+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8346/24/filters-forge-1.1.0%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 441647,
+      "fileID": 7386520,
+      "name": "FramedBlocks-9.4.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7386/520/FramedBlocks-9.4.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 549225,
+      "fileID": 7573740,
+      "name": "framework-forge-1.20.1-0.8.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 943774,
+      "fileID": 8304691,
+      "name": "fruitsdelight-1.1.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8304/691/fruitsdelight-1.1.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 547069,
+      "fileID": 5020368,
+      "name": "furnish-26-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5020/368/furnish-26-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 388172,
+      "fileID": 8285794,
+      "name": "geckolib-forge-1.20.1-4.8.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8285/794/geckolib-forge-1.20.1-4.8.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 848761,
+      "fileID": 6414856,
+      "name": "genshinstrument-1.20-1.20.1-5.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6414/856/genshinstrument-1.20-1.20.1-5.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 955399,
+      "fileID": 5787839,
+      "name": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5787/839/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 658066,
+      "fileID": 5237770,
+      "name": "Good O'l Currency Reforged 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5237/770/Good%20O%27l%20Currency%20Reforged%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 538214,
+      "fileID": 5118729,
+      "name": "handcrafted-forge-1.20.1-3.0.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5118/729/handcrafted-forge-1.20.1-3.0.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 1790221,
+      "fileID": 9551305,
+      "name": "handson_delight-forge-1.20.1-1.3.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9551/305/handson_delight-forge-1.20.1-1.3.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 905719,
+      "fileID": 7716377,
+      "name": "herbalistmod-2.5.0-forge-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7716/377/herbalistmod-2.5.0-forge-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 511172,
+      "fileID": 4834578,
+      "name": "hourglass-1.20-1.2.1.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4834/578/hourglass-1.20-1.2.1.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 686911,
+      "fileID": 8348481,
+      "name": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8348/481/ImmediatelyFast-Forge-1.5.5%2b1.20.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 904471,
+      "fileID": 8074276,
+      "name": "immersive_melodies-0.6.1+1.20.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8074/276/immersive_melodies-0.6.1%2b1.20.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 997252,
+      "fileID": 6157642,
+      "name": "inv_view_forge-2.1.0-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6157/642/inv_view_forge-2.1.0-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1339689,
+      "fileID": 8939252,
+      "name": "InventoryParticles-3.2.0+1.20.1+forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8939/252/InventoryParticles-3.2.0%2b1.20.1%2bforge.jar",
+      "required": true
+    },
+    {
+      "projectID": 258587,
+      "fileID": 8974835,
+      "name": "ItemPhysic_FORGE_v1.8.17_mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8974/835/ItemPhysic_FORGE_v1.8.17_mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 695018,
+      "fileID": 4576733,
+      "name": "iwannaskate-1.2.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4576/733/iwannaskate-1.2.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 623764,
+      "fileID": 8155852,
+      "name": "jamlib-forge-1.3.6+1.20.1-patch.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8155/852/jamlib-forge-1.3.6%2b1.20.1-patch.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 896219,
+      "fileID": 4693390,
+      "name": "JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4693/390/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 561885,
+      "fileID": 6290336,
+      "name": "justzoom_forge_2.1.1_MC_1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6290/336/justzoom_forge_2.1.1_MC_1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1529404,
+      "fileID": 8381689,
+      "name": "kaleidoscope_fruit_brew_forge_1.20.1-1.0.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8381/689/kaleidoscope_fruit_brew_forge_1.20.1-1.0.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 1666863,
+      "fileID": 8726006,
+      "name": "kaleidoscope_grilling-1.1.1-forge1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8726/6/kaleidoscope_grilling-1.1.1-forge1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1309203,
+      "fileID": 8910014,
+      "name": "kaleidoscopecookery-1.5.0-forge+mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8910/14/kaleidoscopecookery-1.5.0-forge%2bmc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1475175,
+      "fileID": 8350841,
+      "name": "kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8350/841/kaleidoscopetavern-1.2.0-forge%2bmc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 410295,
+      "fileID": 5028413,
+      "name": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5028/413/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1244682,
+      "fileID": 8460759,
+      "name": "KotlinLangForge-kff-compat-2.12.2-k2.4.10-2.0+forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8460/759/KotlinLangForge-kff-compat-2.12.2-k2.4.10-2.0%2bforge.jar",
+      "required": true
+    },
+    {
+      "projectID": 864599,
+      "fileID": 5468182,
+      "name": "letsdo-API-forge-1.2.15-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5468/182/letsdo-API-forge-1.2.15-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 886559,
+      "fileID": 5567132,
+      "name": "letsdo-bakery-forge-1.1.15.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5567/132/letsdo-bakery-forge-1.1.15.jar",
+      "required": true
+    },
+    {
+      "projectID": 1038130,
+      "fileID": 6847992,
+      "name": "letsdo-bakery-forge-2.0.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6847/992/letsdo-bakery-forge-2.0.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 858691,
+      "fileID": 6849930,
+      "name": "letsdo-beachparty-forge-2.0.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6849/930/letsdo-beachparty-forge-2.0.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 971636,
+      "fileID": 5427504,
+      "name": "letsdo-brewery-forge-1.1.9.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5427/504/letsdo-brewery-forge-1.1.9.jar",
+      "required": true
+    },
+    {
+      "projectID": 1072398,
+      "fileID": 5823939,
+      "name": "letsdo-camping-forge-1.0.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5823/939/letsdo-camping-forge-1.0.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 846962,
+      "fileID": 5427646,
+      "name": "letsdo-candlelight-forge-1.2.13.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5427/646/letsdo-candlelight-forge-1.2.13.jar",
+      "required": true
+    },
+    {
+      "projectID": 1038117,
+      "fileID": 6850362,
+      "name": "letsdo-candlelight-forge-2.0.5.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6850/362/letsdo-candlelight-forge-2.0.5.jar",
+      "required": true
+    },
+    {
+      "projectID": 1038103,
+      "fileID": 7088013,
+      "name": "letsdo-farm_and_charm-forge-1.0.14.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7088/13/letsdo-farm_and_charm-forge-1.0.14.jar",
+      "required": true
+    },
+    {
+      "projectID": 1062363,
+      "fileID": 5988125,
+      "name": "letsdo-furniture-forge-1.0.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5988/125/letsdo-furniture-forge-1.0.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 951221,
+      "fileID": 6458889,
+      "name": "letsdo-herbalbrews-forge-1.0.12.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6458/889/letsdo-herbalbrews-forge-1.0.12.jar",
+      "required": true
+    },
+    {
+      "projectID": 1197637,
+      "fileID": 6195750,
+      "name": "letsdo-lilis_lucky_lures-forge-1.0.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6195/750/letsdo-lilis_lucky_lures-forge-1.0.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 821483,
+      "fileID": 6467344,
+      "name": "letsdo-meadow-forge-1.3.25.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6467/344/letsdo-meadow-forge-1.3.25.jar",
+      "required": true
+    },
+    {
+      "projectID": 930072,
+      "fileID": 6855728,
+      "name": "letsdo-nethervinery-forge-1.2.19.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6855/728/letsdo-nethervinery-forge-1.2.19.jar",
+      "required": true
+    },
+    {
+      "projectID": 704465,
+      "fileID": 6965751,
+      "name": "letsdo-vinery-forge-1.4.41.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6965/751/letsdo-vinery-forge-1.4.41.jar",
+      "required": true
+    },
+    {
+      "projectID": 1071657,
+      "fileID": 6854817,
+      "name": "letsdo-wildernature-forge-1.0.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6854/817/letsdo-wildernature-forge-1.0.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 1370245,
+      "fileID": 8808488,
+      "name": "libtooltips-2.3-FORGE-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8808/488/libtooltips-2.3-FORGE-1.20.1.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "LuckPerms-Forge-5.4.102.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/00597f94cd1f88a468202c1fa0495106f000d564.jar",
+      "sha1": "00597f94cd1f88a468202c1fa0495106f000d564",
+      "size": 1398478,
+      "required": true
+    },
+    {
+      "projectID": 351725,
+      "fileID": 7627954,
+      "name": "mcw-bridges-3.1.2-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7627/954/mcw-bridges-3.1.2-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 378646,
+      "fileID": 7618714,
+      "name": "mcw-doors-1.1.5-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7618/714/mcw-doors-1.1.5-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 359540,
+      "fileID": 7255630,
+      "name": "mcw-furniture-3.4.1-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7255/630/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 502372,
+      "fileID": 7304117,
+      "name": "mcw-lights-1.1.5-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7304/117/mcw-lights-1.1.5-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 453925,
+      "fileID": 7308423,
+      "name": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7308/423/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 629153,
+      "fileID": 7029554,
+      "name": "mcw-mcwpaths-1.1.1-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7029/554/mcw-mcwpaths-1.1.1-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 363569,
+      "fileID": 7317714,
+      "name": "mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7317/714/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 352039,
+      "fileID": 6494466,
+      "name": "mcw-roofs-2.3.2-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6494/466/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 400933,
+      "fileID": 7256186,
+      "name": "mcw-trapdoors-1.1.5-mc1.20.1forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7256/186/mcw-trapdoors-1.1.5-mc1.20.1forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 902986,
+      "fileID": 6777569,
+      "name": "mighty_mail-forge-1.20.1-1.1.4.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6777/569/mighty_mail-forge-1.20.1-1.1.4.jar",
+      "required": true
+    },
+    {
+      "projectID": 701473,
+      "fileID": 4731811,
+      "name": "MOAdecor ART 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/811/MOAdecor%20ART%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 853639,
+      "fileID": 4731923,
+      "name": "MOAdecor BATH 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/923/MOAdecor%20BATH%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 701502,
+      "fileID": 4731797,
+      "name": "MOAdecor COOKERY 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/797/MOAdecor%20COOKERY%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1012624,
+      "fileID": 5311793,
+      "name": "MOAdecor ELECTRONICS 1.20.1.A.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5311/793/MOAdecor%20ELECTRONICS%201.20.1.A.jar",
+      "required": true
+    },
+    {
+      "projectID": 908847,
+      "fileID": 4733298,
+      "name": "MOAdecor GARDEN 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4733/298/MOAdecor%20GARDEN%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 920001,
+      "fileID": 4784147,
+      "name": "MOAdecor HOLIDAYS 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4784/147/MOAdecor%20HOLIDAYS%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 892530,
+      "fileID": 4731965,
+      "name": "MOAdecor LIGHTS 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/965/MOAdecor%20LIGHTS%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 701517,
+      "fileID": 4731831,
+      "name": "MOAdecor SCIENCE 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/831/MOAdecor%20SCIENCE%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 701524,
+      "fileID": 4731878,
+      "name": "MOAdecor TOYS 1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4731/878/MOAdecor%20TOYS%201.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 790626,
+      "fileID": 9309378,
+      "name": "modernfix-forge-5.27.91+mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9309/378/modernfix-forge-5.27.91%2bmc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 499980,
+      "fileID": 8261419,
+      "name": "moonlight-1.20-2.16.34-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8261/419/moonlight-1.20-2.16.34-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 1399257,
+      "fileID": 8939037,
+      "name": "MossyLib-1.6.0+1.20.1+forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8939/37/MossyLib-1.6.0%2b1.20.1%2bforge.jar",
+      "required": true
+    },
+    {
+      "projectID": 60089,
+      "fileID": 5338457,
+      "name": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 581495,
+      "fileID": 6020952,
+      "name": "oculus-mc1.20.1-1.8.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 689467,
+      "fileID": 7872374,
+      "name": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7872/374/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "required": true
+    },
+    {
+      "projectID": 1219053,
+      "fileID": 8275089,
+      "name": "particular-1.20.1-Forge-1.5.5.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8275/89/particular-1.20.1-Forge-1.5.5.jar",
+      "required": true
+    },
+    {
+      "projectID": 306770,
+      "fileID": 7731017,
+      "name": "Patchouli-1.20.1-85-FORGE.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7731/17/Patchouli-1.20.1-85-FORGE.jar",
+      "required": true
+    },
+    {
+      "projectID": 319596,
+      "fileID": 5393101,
+      "name": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5393/101/Pehkui-3.8.2%2b1.20.1-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 867232,
+      "fileID": 6675233,
+      "name": "perfectplushies-forge-1.20.1-1.13.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6675/233/perfectplushies-forge-1.20.1-1.13.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 283644,
+      "fileID": 6274231,
+      "name": "Placebo-1.20.1-8.6.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6274/231/Placebo-1.20.1-8.6.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 467028,
+      "fileID": 8890188,
+      "name": "plasmovoice-forge-1.20.1-2.1.17.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8890/188/plasmovoice-forge-1.20.1-2.1.17.jar",
+      "required": true
+    },
+    {
+      "projectID": 658587,
+      "fileID": 4587214,
+      "name": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1%2b1.20.jar",
+      "required": true
+    },
+    {
+      "projectID": 266890,
+      "fileID": 6048921,
+      "name": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6048/921/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1162591,
+      "fileID": 6044204,
+      "name": "playingcards-2.0.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6044/204/playingcards-2.0.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 345779,
+      "fileID": 5095685,
+      "name": "plonk-1.20.1-10.0.5-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5095/685/plonk-1.20.1-10.0.5-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 388800,
+      "fileID": 8854504,
+      "name": "polymorph-forge-0.49.11+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8854/504/polymorph-forge-0.49.11%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1372086,
+      "fileID": 8338959,
+      "name": "preloading-tricks-3.7.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8338/959/preloading-tricks-3.7.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 433068,
+      "fileID": 5015286,
+      "name": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1527536,
+      "fileID": 8003963,
+      "name": "proximitytext-1.20.1-1.0.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8003/963/proximitytext-1.20.1-1.0.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 716287,
+      "fileID": 4584015,
+      "name": "ProximityTextChat-1.20.1-1.3FE.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4584/15/ProximityTextChat-1.20.1-1.3FE.jar",
+      "required": false
+    },
+    {
+      "projectID": 1412699,
+      "fileID": 7962893,
+      "name": "pv-addon-broadcast-1.1.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7962/893/pv-addon-broadcast-1.1.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1411815,
+      "fileID": 7369292,
+      "name": "pv-addon-soundphysics-1.1.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7369/292/pv-addon-soundphysics-1.1.2.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "quicknick-1.1.2.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8c50ade58d0370538161f759c5bde209c2331d30.jar",
+      "sha1": "8c50ade58d0370538161f759c5bde209c2331d30",
+      "size": 35519,
+      "required": true
+    },
+    {
+      "projectID": 897377,
+      "fileID": 6223817,
+      "name": "redeco-1.14.1-forge-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6223/817/redeco-1.14.1-forge-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 897116,
+      "fileID": 7110922,
+      "name": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "required": true
+    },
+    {
+      "projectID": 570073,
+      "fileID": 5659871,
+      "name": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "required": true
+    },
+    {
+      "projectID": 452834,
+      "fileID": 7508764,
+      "name": "rightclickharvest-forge-4.6.1+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7508/764/rightclickharvest-forge-4.6.1%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 670986,
+      "fileID": 5093785,
+      "name": "saturn-mc1.20.1-0.1.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5093/785/saturn-mc1.20.1-0.1.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 961802,
+      "fileID": 9107124,
+      "name": "scholar-1.20.1-1.2.9-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9107/124/scholar-1.20.1-1.2.9-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 858542,
+      "fileID": 5284015,
+      "name": "Searchables-forge-1.20.1-1.0.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 1302716,
+      "fileID": 6918766,
+      "name": "seasonal_lets_do-forge-1.3.0+1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6918/766/seasonal_lets_do-forge-1.3.0%2b1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1483881,
+      "fileID": 8215905,
+      "name": "selling_bin-1.4.3-FORGE-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8215/905/selling_bin-1.4.3-FORGE-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 291874,
+      "fileID": 8246702,
+      "name": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8246/702/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 473451,
+      "fileID": 8134789,
+      "name": "SereneShrubbery-Forge-1.20.1-v2.4.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8134/789/SereneShrubbery-Forge-1.20.1-v2.4.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 1636639,
+      "fileID": 9298302,
+      "name": "SignBuilder-1.20.1-forge-1.4.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/9298/302/SignBuilder-1.20.1-forge-1.4.1.jar",
+      "required": false
+    },
+    {
+      "projectID": 521480,
+      "fileID": 8906428,
+      "name": "skinlayers3d-forge-1.11.3-mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8906/428/skinlayers3d-forge-1.11.3-mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1019168,
+      "fileID": 5346528,
+      "name": "soccermod-0.1-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5346/528/soccermod-0.1-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 551736,
+      "fileID": 6044481,
+      "name": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1103431,
+      "fileID": 6100812,
+      "name": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 535489,
+      "fileID": 7032235,
+      "name": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7032/235/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 361579,
+      "fileID": 4738952,
+      "name": "spark-1.10.53-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 1183801,
+      "fileID": 6852128,
+      "name": "ssedeco-1.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6852/128/ssedeco-1.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1357603,
+      "fileID": 8984702,
+      "name": "starcatcher-3.1.4.6-FORGE-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8984/702/starcatcher-3.1.4.6-FORGE-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 1066037,
+      "fileID": 8070773,
+      "name": "stardew_fishing-3.7-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8070/773/stardew_fishing-3.7-1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 438332,
+      "fileID": 4715408,
+      "name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "required": true
+    },
+    {
+      "projectID": 454372,
+      "fileID": 6034718,
+      "name": "supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6034/718/supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+      "required": true
+    },
+    {
+      "projectID": 412082,
+      "fileID": 7884611,
+      "name": "supplementaries-1.20-3.1.43-forge.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7884/611/supplementaries-1.20-3.1.43-forge.jar",
+      "required": true
+    },
+    {
+      "projectID": 568104,
+      "fileID": 6954817,
+      "name": "swdm-1.20.1-3.1.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6954/817/swdm-1.20.1-3.1.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 582697,
+      "fileID": 8095324,
+      "name": "swem-1.20.1-1.6.6.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8095/324/swem-1.20.1-1.6.6.jar",
+      "required": true
+    },
+    {
+      "projectID": 1626467,
+      "fileID": 8532528,
+      "name": "swemcull-1.20.1-1.0.3.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8532/528/swemcull-1.20.1-1.0.3.jar",
+      "required": true
+    },
+    {
+      "projectID": 467136,
+      "fileID": 5318681,
+      "name": "table_top_craft-1.20.1-6.1.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/5318/681/table_top_craft-1.20.1-6.1.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 563928,
+      "fileID": 6290448,
+      "name": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "required": true
+    },
+    {
+      "projectID": 896915,
+      "fileID": 8784910,
+      "name": "tobacconistmod-4.0.0-forge-1.20.1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8784/910/tobacconistmod-4.0.0-forge-1.20.1.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "tretackshop-4.6.5--1.20.1-Normal-Build.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/da69fa7fcc5ae87519b716bfaad7d17eb6187deb.jar",
+      "sha1": "da69fa7fcc5ae87519b716bfaad7d17eb6187deb",
+      "size": 16909611,
+      "required": true
+    },
+    {
+      "projectID": 423535,
+      "fileID": 7668129,
+      "name": "Vanishmod-1.20.1-1.1.21.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7668/129/Vanishmod-1.20.1-1.1.21.jar",
+      "required": true
+    },
+    {
+      "projectID": 834607,
+      "fileID": 7134293,
+      "name": "waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7134/293/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+      "required": true
+    },
+    {
+      "projectID": 1395870,
+      "fileID": 7543999,
+      "name": "watermedia_youtube_plugin-2.1.2.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7543/999/watermedia_youtube_plugin-2.1.2.jar",
+      "required": true
+    },
+    {
+      "projectID": 869524,
+      "fileID": 7281929,
+      "name": "watermedia-2.1.37.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7281/929/watermedia-2.1.37.jar",
+      "required": true
+    },
+    {
+      "projectID": 1167473,
+      "fileID": 7021437,
+      "name": "watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7021/437/watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+      "required": true
+    },
+    {
+      "projectID": 1506251,
+      "fileID": 8913599,
+      "name": "Windy_Forge-1.20.1-v1.2.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8913/599/Windy_Forge-1.20.1-v1.2.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 225608,
+      "fileID": 4586218,
+      "name": "worldedit-mod-7.2.15.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/4586/218/worldedit-mod-7.2.15.jar",
+      "required": true
+    },
+    {
+      "projectID": 350727,
+      "fileID": 8521309,
+      "name": "xercapaint-1.20.1-2.0.0.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/8521/309/xercapaint-1.20.1-2.0.0.jar",
+      "required": true
+    },
+    {
+      "projectID": 663276,
+      "fileID": 7366725,
+      "name": "yawp-1.20.1-forge-0.6.3-beta1.jar",
+      "dir": "mods",
+      "url": "https://edge.forgecdn.net/files/7366/725/yawp-1.20.1-forge-0.6.3-beta1.jar",
+      "required": true
+    },
+    {
+      "dir": "mods",
+      "name": "yuushya-1.20.1-forge-2.3.0 San. Laurette.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/820ea26c468b4f276910e6242823dc2250883258.jar",
+      "sha1": "820ea26c468b4f276910e6242823dc2250883258",
+      "size": 27351801,
+      "required": true
+    },
+    {
+      "projectID": 990406,
+      "fileID": 6105672,
+      "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+      "dir": "resourcepacks",
+      "url": "https://edge.forgecdn.net/files/6105/672/-1.21.2%20Fresh%20Moves%20v3.1%20(With%20Animated%20Eyes).zip",
+      "required": true
+    },
+    {
+      "projectID": 1281029,
+      "fileID": 8245230,
+      "name": "FA+Player-v1.1.zip",
+      "dir": "resourcepacks",
+      "url": "https://edge.forgecdn.net/files/8245/230/FA%2bPlayer-v1.1.zip",
+      "required": true
+    },
+    {
+      "dir": "resourcepacks",
+      "name": "Furnish Door Knock Silencer.zip",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b4995b986926de8db3fd778dbd8bd68aaf5f64e0.zip",
+      "sha1": "b4995b986926de8db3fd778dbd8bd68aaf5f64e0",
+      "size": 13589,
+      "required": true
+    },
+    {
+      "projectID": 385587,
+      "fileID": 8123288,
+      "name": "ComplementaryUnbound_r5.8.1.zip",
+      "dir": "shaderpacks",
+      "url": "https://edge.forgecdn.net/files/8123/288/ComplementaryUnbound_r5.8.1.zip",
+      "required": true
+    }
+  ],
+  "exclude": [
+    "mods/LauretteDisplay-1.20.1-forge-1.1.4.jar",
+    "mods/collegio_aesthetics-1.4.2.jar",
+    "mods/collegio_hud-forge-1.20.1-1.8.0.jar",
+    "mods/collegio_hud-forge-1.20.1-2.0.0.jar",
+    "mods/collegio_menu-1.0.0.jar",
+    "mods/collegio_menu-1.1.0.jar",
+    "mods/collegio_menu-1.2.0.jar",
+    "mods/collegio_tweaks-1.21.2.jar",
+    "mods/collegio_tweaks-1.23.0.jar",
+    "mods/tretackshop-5.2.1--1.20.1.jar"
+  ],
+  "grafica": {
+    "version": "1050768175b4",
+    "launcher": "1.1.0",
+    "files": [
+      {
+        "path": "animations.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/23aa8b21eb91ad7227bb2ea0b91f2c73a09d87f2.js",
+        "sha1": "23aa8b21eb91ad7227bb2ea0b91f2c73a09d87f2",
+        "size": 31539
+      },
+      {
+        "path": "docs/informazioni-collegio.pdf",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/32f0cdbdf1b4121c2d2271595b9b5ec792ff614f.pdf",
+        "sha1": "32f0cdbdf1b4121c2d2271595b9b5ec792ff614f",
+        "size": 596347
+      },
+      {
+        "path": "docs/lettera-invito.pdf",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0f289cf2f39c80379bddfdfbba3eedf3aaf7e59d.pdf",
+        "sha1": "0f289cf2f39c80379bddfdfbba3eedf3aaf7e59d",
+        "size": 145669
+      },
+      {
+        "path": "docs/percorso-studi.pdf",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a8a059ea7d9ddb63a37862f3ea14772f021729e9.pdf",
+        "sha1": "a8a059ea7d9ddb63a37862f3ea14772f021729e9",
+        "size": 477046
+      },
+      {
+        "path": "docs/regolamento-server.pdf",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e073f9b3d49057348cf0edb059a295e1c4df460a.pdf",
+        "sha1": "e073f9b3d49057348cf0edb059a295e1c4df460a",
+        "size": 560818
+      },
+      {
+        "path": "fonts/cormorant-garamond-latin-500-italic.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b61f1c3b81a7c243187ef0fca52592d049f60492.woff2",
+        "sha1": "b61f1c3b81a7c243187ef0fca52592d049f60492",
+        "size": 23924
+      },
+      {
+        "path": "fonts/cormorant-garamond-latin-500-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c20b57f6f4e8efd9971192771cd88596d52e84e9.woff2",
+        "sha1": "c20b57f6f4e8efd9971192771cd88596d52e84e9",
+        "size": 23312
+      },
+      {
+        "path": "fonts/cormorant-garamond-latin-600-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0e24538e798117840417df6372cb6bcf99148563.woff2",
+        "sha1": "0e24538e798117840417df6372cb6bcf99148563",
+        "size": 23396
+      },
+      {
+        "path": "fonts/cormorant-garamond-latin-700-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/22e0e8ec87c1251388d561eee93d3ef36a279286.woff2",
+        "sha1": "22e0e8ec87c1251388d561eee93d3ef36a279286",
+        "size": 22340
+      },
+      {
+        "path": "fonts/inter-latin-400-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/68f645c6b6ff12e25c54b13d4ed119e631dcbb26.woff2",
+        "sha1": "68f645c6b6ff12e25c54b13d4ed119e631dcbb26",
+        "size": 23664
+      },
+      {
+        "path": "fonts/inter-latin-500-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6b66c741bf8bc3ce248af04b2051a648a38391d6.woff2",
+        "sha1": "6b66c741bf8bc3ce248af04b2051a648a38391d6",
+        "size": 24272
+      },
+      {
+        "path": "fonts/inter-latin-600-normal.woff2",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e0d61f6dc511d64a072b2f4dc94e155ecf1bb6f6.woff2",
+        "sha1": "e0d61f6dc511d64a072b2f4dc94e155ecf1bb6f6",
+        "size": 24452
+      },
+      {
+        "path": "img/collegio.webp",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0889dac175e28abacd6be011371d3822a6e68376.webp",
+        "sha1": "0889dac175e28abacd6be011371d3822a6e68376",
+        "size": 391874
+      },
+      {
+        "path": "index.html",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9111e49b89600fc8716ef714825f0ebffc08d34e.html",
+        "sha1": "9111e49b89600fc8716ef714825f0ebffc08d34e",
+        "size": 26086
+      },
+      {
+        "path": "news.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/748b8d148da697f9e2d91bce606b87934f3f5bf2.js",
+        "sha1": "748b8d148da697f9e2d91bce606b87934f3f5bf2",
+        "size": 7582
+      },
+      {
+        "path": "renderer.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ac38884f6051be4f6a31563ea05461f2cab793f6.js",
+        "sha1": "ac38884f6051be4f6a31563ea05461f2cab793f6",
+        "size": 16407
+      },
+      {
+        "path": "rules.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8f4cf01c7b09375ca6f9d1bff0fa537040f6c77e.js",
+        "sha1": "8f4cf01c7b09375ca6f9d1bff0fa537040f6c77e",
+        "size": 1344
+      },
+      {
+        "path": "skins.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/089e6cbf59fe3e5d30a137a8f0c2d3e2ad638c72.js",
+        "sha1": "089e6cbf59fe3e5d30a137a8f0c2d3e2ad638c72",
+        "size": 14063
+      },
+      {
+        "path": "styles.css",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/14e83f337a19e1df6fdb083ba253465d2b95b8f6.css",
+        "sha1": "14e83f337a19e1df6fdb083ba253465d2b95b8f6",
+        "size": 88908
+      },
+      {
+        "path": "theme.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7fd6d63a2af3bde6eca53196647242385e7b084f.js",
+        "sha1": "7fd6d63a2af3bde6eca53196647242385e7b084f",
+        "size": 219
+      },
+      {
+        "path": "vendor/skinview3d.bundle.js",
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d196e9c9b397895ac75ac61ec59aa9369c4a6ebb.js",
+        "sha1": "d196e9c9b397895ac75ac61ec59aa9369c4a6ebb",
+        "size": 477198
+      }
+    ]
+  },
+  "changes": {
+    "added": [],
+    "updated": [
+      "grafica del launcher"
+    ],
+    "removed": []
+  },
+  "publishedAt": "2026-12-22T10:43:48.406Z"
+}
