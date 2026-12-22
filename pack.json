@@ -1,6 +1,6 @@
 {
   "name": "Collegio San Laurette",
-  "version": "a60794eb12df",
+  "version": "1283ad262bc6",
   "minecraft": "1.20.1",
   "forge": "47.4.10",
   "files": [
@@ -198,10 +198,10 @@
     },
     {
       "dir": "mods",
-      "name": "collegio_hud-forge-1.20.1-2.4.3.jar",
-      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/90e56c77e76154430b2267f1030e27103b7f5547.jar",
-      "sha1": "90e56c77e76154430b2267f1030e27103b7f5547",
-      "size": 18223379,
+      "name": "collegio_hud-forge-1.20.1-2.4.4.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/606ec6061214afc1acf7c1ae32bffa3c24c7a47f.jar",
+      "sha1": "606ec6061214afc1acf7c1ae32bffa3c24c7a47f",
+      "size": 18224868,
       "required": true
     },
     {
@@ -1533,27 +1533,19 @@
       "required": true
     },
     {
-      "projectID": 990406,
-      "fileID": 6105672,
-      "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
-      "dir": "resourcepacks",
-      "url": "https://edge.forgecdn.net/files/6105/672/-1.21.2%20Fresh%20Moves%20v3.1%20(With%20Animated%20Eyes).zip",
-      "required": true
-    },
-    {
-      "projectID": 1281029,
-      "fileID": 8245230,
-      "name": "FA+Player-v1.1.zip",
-      "dir": "resourcepacks",
-      "url": "https://edge.forgecdn.net/files/8245/230/FA%2bPlayer-v1.1.zip",
-      "required": true
-    },
-    {
       "dir": "resourcepacks",
       "name": "Furnish Door Knock Silencer.zip",
       "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b4995b986926de8db3fd778dbd8bd68aaf5f64e0.zip",
       "sha1": "b4995b986926de8db3fd778dbd8bd68aaf5f64e0",
       "size": 13589,
+      "required": true
+    },
+    {
+      "dir": "resourcepacks",
+      "name": "Texture Laurettes.zip",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d8e57b253a6b2c7a7d11b474ece1bca93aa5b996.zip",
+      "sha1": "d8e57b253a6b2c7a7d11b474ece1bca93aa5b996",
+      "size": 60212,
       "required": true
     },
     {
@@ -1575,11 +1567,13 @@
     "mods/collegio_menu-1.2.0.jar",
     "mods/collegio_tweaks-1.21.2.jar",
     "mods/collegio_tweaks-1.23.0.jar",
-    "mods/tretackshop-5.2.1--1.20.1.jar"
+    "mods/tretackshop-5.2.1--1.20.1.jar",
+    "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+    "resourcepacks/FA+Player-v1.1.zip"
   ],
   "grafica": {
-    "version": "1050768175b4",
-    "launcher": "1.1.0",
+    "version": "ae27eb36fce2",
+    "launcher": "1.2.0",
     "files": [
       {
         "path": "animations.js",
@@ -1661,9 +1655,9 @@
       },
       {
         "path": "index.html",
-        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9111e49b89600fc8716ef714825f0ebffc08d34e.html",
-        "sha1": "9111e49b89600fc8716ef714825f0ebffc08d34e",
-        "size": 26086
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/edc7ac40a620a35f44e49a478d69f9675fa40127.html",
+        "sha1": "edc7ac40a620a35f44e49a478d69f9675fa40127",
+        "size": 25574
       },
       {
         "path": "news.js",
@@ -1673,9 +1667,9 @@
       },
       {
         "path": "renderer.js",
-        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ac38884f6051be4f6a31563ea05461f2cab793f6.js",
-        "sha1": "ac38884f6051be4f6a31563ea05461f2cab793f6",
-        "size": 16407
+        "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b4490ec6eb1ee671a7ed2aa16414290fd2ed8863.js",
+        "sha1": "b4490ec6eb1ee671a7ed2aa16414290fd2ed8863",
+        "size": 15578
       },
       {
         "path": "rules.js",
@@ -1709,12 +1703,1956 @@
       }
     ]
   },
+  "configs": [
+    {
+      "path": "config/accessories.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/363707622ec0ca27bcac8907ae9d1f68c94b3d9a.json5",
+      "sha1": "363707622ec0ca27bcac8907ae9d1f68c94b3d9a",
+      "size": 745
+    },
+    {
+      "path": "config/all_the_clothes/wardrobe/eyes/.order.txt",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/304ac5bbf16016d11f04dda7d5ff0018673d6510.txt",
+      "sha1": "304ac5bbf16016d11f04dda7d5ff0018673d6510",
+      "size": 63
+    },
+    {
+      "path": "config/all_the_clothes/wardrobe/eyes_2x2/.order.txt",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/304ac5bbf16016d11f04dda7d5ff0018673d6510.txt",
+      "sha1": "304ac5bbf16016d11f04dda7d5ff0018673d6510",
+      "size": 63
+    },
+    {
+      "path": "config/all_the_clothes/wardrobe/skins/.order.txt",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4e970f86a0c219a9ea79d7022ed212ce1c206490.txt",
+      "sha1": "4e970f86a0c219a9ea79d7022ed212ce1c206490",
+      "size": 52
+    },
+    {
+      "path": "config/alltheleaks.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e17f60da12c1c521f55e9f217e90a6913bb67323.json",
+      "sha1": "e17f60da12c1c521f55e9f217e90a6913bb67323",
+      "size": 296
+    },
+    {
+      "path": "config/amendments-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/eae21a8bab7b8396335c0018948d34c8c5c04f8b.toml",
+      "sha1": "eae21a8bab7b8396335c0018948d34c8c5c04f8b",
+      "size": 4363
+    },
+    {
+      "path": "config/amendments-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4b23021089f830dacf965526794177ff441335ea.toml",
+      "sha1": "4b23021089f830dacf965526794177ff441335ea",
+      "size": 5008
+    },
+    {
+      "path": "config/appleskin-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b4e86d6354c33b1de20db6672f2f8e93cd084fac.toml",
+      "sha1": "b4e86d6354c33b1de20db6672f2f8e93cd084fac",
+      "size": 1361
+    },
+    {
+      "path": "config/apricityui-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1be4ca2c37c48a9dd9e766636bb1bb9394af71a2.toml",
+      "sha1": "1be4ca2c37c48a9dd9e766636bb1bb9394af71a2",
+      "size": 197
+    },
+    {
+      "path": "config/axiom/axiom.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e1c5058048ca32164d4b4460f067a3186d297a1d.json",
+      "sha1": "e1c5058048ca32164d4b4460f067a3186d297a1d",
+      "size": 9490
+    },
+    {
+      "path": "config/axiom/imgui.ini",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7ed3c78961e04742912ce8b5af074478aed10391.ini",
+      "sha1": "7ed3c78961e04742912ce8b5af074478aed10391",
+      "size": 1966
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/aff5e1434dd35e1349ef9ebb6a40148c71e7bab2.txt",
+      "sha1": "aff5e1434dd35e1349ef9ebb6a40148c71e7bab2",
+      "size": 3458
+    },
+    {
+      "path": "config/bakery.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/35e4c7752e130bac56536eb4d975cae805de41c4.toml",
+      "sha1": "35e4c7752e130bac56536eb4d975cae805de41c4",
+      "size": 5617
+    },
+    {
+      "path": "config/bbs/settings/bbs.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a087d24356cc3a67c55f140e05595182643d16d2.json",
+      "sha1": "a087d24356cc3a67c55f140e05595182643d16d2",
+      "size": 8208
+    },
+    {
+      "path": "config/bbs/settings/keybinds.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/63f778776771915db57395df7e895767eb010a2c.json",
+      "sha1": "63f778776771915db57395df7e895767eb010a2c",
+      "size": 3470
+    },
+    {
+      "path": "config/beachparty.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c0ad00934c6d8d4f5e1174e799bac2d58d320437.toml",
+      "sha1": "c0ad00934c6d8d4f5e1174e799bac2d58d320437",
+      "size": 394
+    },
+    {
+      "path": "config/bettas_aquatics-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b1d7c2c2bb1210e40d16a8badc8e92d205175a28.toml",
+      "sha1": "b1d7c2c2bb1210e40d16a8badc8e92d205175a28",
+      "size": 415
+    },
+    {
+      "path": "config/bettercombat/client.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f80eb0aee4b780834fb53b67d81d0888f1e82e1b.json5",
+      "sha1": "f80eb0aee4b780834fb53b67d81d0888f1e82e1b",
+      "size": 554
+    },
+    {
+      "path": "config/bettercombat/fallback_compatibility.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8efde77c49f6cd7c4035ee3f554c25f63532335a.json",
+      "sha1": "8efde77c49f6cd7c4035ee3f554c25f63532335a",
+      "size": 2995
+    },
+    {
+      "path": "config/bettercombat/server.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/78014c28e4cdac421da611e2bd86ec19d1425f89.json5",
+      "sha1": "78014c28e4cdac421da611e2bd86ec19d1425f89",
+      "size": 5268
+    },
+    {
+      "path": "config/blackboard-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ac7736cfee9e6c4755dcc1a9a7bf69f75c24a6da.toml",
+      "sha1": "ac7736cfee9e6c4755dcc1a9a7bf69f75c24a6da",
+      "size": 1083
+    },
+    {
+      "path": "config/brute_force_rendering_culling-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a05cc20aedfe75ba98e3012ad438521ee4eb8baf.toml",
+      "sha1": "a05cc20aedfe75ba98e3012ad438521ee4eb8baf",
+      "size": 658
+    },
+    {
+      "path": "config/chaoscrafts_device_mod-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8f9737197199c3c3c7d205cb8922fbe4bf5292ef.toml",
+      "sha1": "8f9737197199c3c3c7d205cb8922fbe4bf5292ef",
+      "size": 1074
+    },
+    {
+      "path": "config/chatcolours-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7f008c1351f4ec858c78745fd8c607dadc04fb97.toml",
+      "sha1": "7f008c1351f4ec858c78745fd8c607dadc04fb97",
+      "size": 500
+    },
+    {
+      "path": "config/chiselsandbits-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3557e508108788c3bd623d55d8df9b910eb4f1c0.toml",
+      "sha1": "3557e508108788c3bd623d55d8df9b910eb4f1c0",
+      "size": 4471
+    },
+    {
+      "path": "config/chiselsandbits-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3bed565c5990c49ba07be8c6701208acfc3e6838.toml",
+      "sha1": "3bed565c5990c49ba07be8c6701208acfc3e6838",
+      "size": 561
+    },
+    {
+      "path": "config/cinematic-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c682265675a6df0d88952042deb55dbb4b53d188.toml",
+      "sha1": "c682265675a6df0d88952042deb55dbb4b53d188",
+      "size": 4582
+    },
+    {
+      "path": "config/citadel-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f3aad9442cc4ae95760ceb68f75d5735e9247f6a.toml",
+      "sha1": "f3aad9442cc4ae95760ceb68f75d5735e9247f6a",
+      "size": 648
+    },
+    {
+      "path": "config/cmdcam-client.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/109e8bdbbbdb5bee6d2d7d0a39f1463e971960e9.json",
+      "sha1": "109e8bdbbbdb5bee6d2d7d0a39f1463e971960e9",
+      "size": 24
+    },
+    {
+      "path": "config/collegiohud-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2e04cf1e7b869294a907adb2c731932aa819bc4f.toml",
+      "sha1": "2e04cf1e7b869294a907adb2c731932aa819bc4f",
+      "size": 1662
+    },
+    {
+      "path": "config/com.yuushya/client_config.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8e44b2ac8e67079295fc9e6426427dd7ef5067d3.json",
+      "sha1": "8e44b2ac8e67079295fc9e6426427dd7ef5067d3",
+      "size": 20
+    },
+    {
+      "path": "config/connector.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/23753ccb810b4975165448040217d5c5d55a8322.json",
+      "sha1": "23753ccb810b4975165448040217d5c5d55a8322",
+      "size": 144
+    },
+    {
+      "path": "config/continuity.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dcd61957c3ede67c890235ee6615d0f0945118cd.json",
+      "sha1": "dcd61957c3ede67c890235ee6615d0f0945118cd",
+      "size": 122
+    },
+    {
+      "path": "config/CoroUtil/General.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/5591e4868d6f01b3c66c308869f1f180728b2eef.toml",
+      "sha1": "5591e4868d6f01b3c66c308869f1f180728b2eef",
+      "size": 133
+    },
+    {
+      "path": "config/cozycafe-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0b9e751ae76372a3995e0d5658969fbc0a335172.toml",
+      "sha1": "0b9e751ae76372a3995e0d5658969fbc0a335172",
+      "size": 3401
+    },
+    {
+      "path": "config/curios-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3034250c05362494c9f366e5cca449dcea88885d.toml",
+      "sha1": "3034250c05362494c9f366e5cca449dcea88885d",
+      "size": 706
+    },
+    {
+      "path": "config/curios-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/71b3af0db517d1651174a40732633899cbabc927.toml",
+      "sha1": "71b3af0db517d1651174a40732633899cbabc927",
+      "size": 161
+    },
+    {
+      "path": "config/CustomNpcs.cfg",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f9b3b58ad621b21371e0ecbfdbbbceff7f6cafce.cfg",
+      "sha1": "f9b3b58ad621b21371e0ecbfdbbbceff7f6cafce",
+      "size": 2928
+    },
+    {
+      "path": "config/diet-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/fc5746447fd57e24fc748a53d0c97986e2226b6b.toml",
+      "sha1": "fc5746447fd57e24fc748a53d0c97986e2226b6b",
+      "size": 389
+    },
+    {
+      "path": "config/diet-server.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f6767c38f97b35e9a7544af1cb36a9992760ab8f.toml",
+      "sha1": "f6767c38f97b35e9a7544af1cb36a9992760ab8f",
+      "size": 1073
+    },
+    {
+      "path": "config/Dusty Decorations Config.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ac3e7a73114fe97cc7f4efd6eaf8ab06e4b75587.toml",
+      "sha1": "ac3e7a73114fe97cc7f4efd6eaf8ab06e4b75587",
+      "size": 1128
+    },
+    {
+      "path": "config/dynamic_fps.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/5f36b2ea290645ee34d943220a14b54ee5ea5be5.json",
+      "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5",
+      "size": 3
+    },
+    {
+      "path": "config/embeddium-mixins.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a729ee50d18cf2204ff9fc33bc21641d55185c88.properties",
+      "sha1": "a729ee50d18cf2204ff9fc33bc21641d55185c88",
+      "size": 269
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/de8add0f213fe49e16011076be4efa52e5f4b570.json",
+      "sha1": "de8add0f213fe49e16011076be4efa52e5f4b570",
+      "size": 851
+    },
+    {
+      "path": "config/emotecraft_emote_map.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/be63473ca7f8286a8827f2e151fff6ce4016ff4d.json",
+      "sha1": "be63473ca7f8286a8827f2e151fff6ce4016ff4d",
+      "size": 117
+    },
+    {
+      "path": "config/emotecraft.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/78070d95610f8af48d791457a4a06df26f17da63.json",
+      "sha1": "78070d95610f8af48d791457a4a06df26f17da63",
+      "size": 4479
+    },
+    {
+      "path": "config/entity_model_features.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7fefe690037952896b8f0d2cdf1f27f6ac53a58d.json",
+      "sha1": "7fefe690037952896b8f0d2cdf1f27f6ac53a58d",
+      "size": 1242
+    },
+    {
+      "path": "config/entity_texture_features.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f7e3ee5df67424d67e25d02aa537abba6e580a87.json",
+      "sha1": "f7e3ee5df67424d67e25d02aa537abba6e580a87",
+      "size": 1424
+    },
+    {
+      "path": "config/entityculling.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/71d872172923ba0b593d8654bfd596f9520ddc8b.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
+      "size": 2248
+    },
+    {
+      "path": "config/epicfight-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b9c23789fdd82c172c5ecc84f7da75cb3748046d.toml",
+      "sha1": "b9c23789fdd82c172c5ecc84f7da75cb3748046d",
+      "size": 15608
+    },
+    {
+      "path": "config/epicfight-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/169e9a0926589bb512772514a6cbfb6c21616478.toml",
+      "sha1": "169e9a0926589bb512772514a6cbfb6c21616478",
+      "size": 533
+    },
+    {
+      "path": "config/epicknights/armor.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c9b29e24eb45d66074b89ebbcd54f47d42679d9b.json5",
+      "sha1": "c9b29e24eb45d66074b89ebbcd54f47d42679d9b",
+      "size": 12687
+    },
+    {
+      "path": "config/epicknights/general.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3352660b9e6b17d04a0b566f6b468fdbebd8f455.json5",
+      "sha1": "3352660b9e6b17d04a0b566f6b468fdbebd8f455",
+      "size": 1915
+    },
+    {
+      "path": "config/epicknights/mobs_equipment.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/05f856c098bb6c49f360edc0b2b30b3c1592369c.json5",
+      "sha1": "05f856c098bb6c49f360edc0b2b30b3c1592369c",
+      "size": 1991
+    },
+    {
+      "path": "config/epicknights/shields.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/27bd5e72b9108027e199029e342d7122b2ae8f7f.json5",
+      "sha1": "27bd5e72b9108027e199029e342d7122b2ae8f7f",
+      "size": 1781
+    },
+    {
+      "path": "config/epicknights/weapons.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/eb599aac0e79611ce682c0288cbefa4cf8894482.json5",
+      "sha1": "eb599aac0e79611ce682c0288cbefa4cf8894482",
+      "size": 9918
+    },
+    {
+      "path": "config/essential-mod-partner/config.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/17a8e0d25fac6db2616083d50ecc8b5ec6caf010.json",
+      "sha1": "17a8e0d25fac6db2616083d50ecc8b5ec6caf010",
+      "size": 28
+    },
+    {
+      "path": "config/etf_warnings.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1573fc320a363b30a1a5e4cae1d4596ec177085d.json",
+      "sha1": "1573fc320a363b30a1a5e4cae1d4596ec177085d",
+      "size": 28
+    },
+    {
+      "path": "config/evenmore_instrument_configs.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2693b0ac8b97f05f9ecebd5edcc3064cf4ec6f0a.toml",
+      "sha1": "2693b0ac8b97f05f9ecebd5edcc3064cf4ec6f0a",
+      "size": 138
+    },
+    {
+      "path": "config/everlastingskins-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4eff060d1fbe395b3f836b0d60ff2207bc2a1eab.toml",
+      "sha1": "4eff060d1fbe395b3f836b0d60ff2207bc2a1eab",
+      "size": 132
+    },
+    {
+      "path": "config/exposure_polaroid-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/84bec74e395e31a33233ad8d008577f109835f1e.toml",
+      "sha1": "84bec74e395e31a33233ad8d008577f109835f1e",
+      "size": 595
+    },
+    {
+      "path": "config/exposure-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/39c7e3976be6ecbea4169033e950b56d1066c432.toml",
+      "sha1": "39c7e3976be6ecbea4169033e950b56d1066c432",
+      "size": 6479
+    },
+    {
+      "path": "config/exposure-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/35555e409a7a6adc8fd4bca097f8eece4ddba50b.toml",
+      "sha1": "35555e409a7a6adc8fd4bca097f8eece4ddba50b",
+      "size": 355
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c29f38b93a3708521331116131d55f89a85d4bd9.properties",
+      "sha1": "c29f38b93a3708521331116131d55f89a85d4bd9",
+      "size": 290
+    },
+    {
+      "path": "config/farmandcharm.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/24e1d87666674e5f9d641ac5cba11db019e9d5e1.toml",
+      "sha1": "24e1d87666674e5f9d641ac5cba11db019e9d5e1",
+      "size": 4416
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0837b7da65d2d2b5fe8430ecddae8a97379d8c55.toml",
+      "sha1": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55",
+      "size": 478
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/5f3a0af48b61c6b2935284df7282d6a32fad7414.toml",
+      "sha1": "5f3a0af48b61c6b2935284df7282d6a32fad7414",
+      "size": 3930
+    },
+    {
+      "path": "config/faunify-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dedc6f2bcc281dc7f95842da85fd52350c4b42ce.toml",
+      "sha1": "dedc6f2bcc281dc7f95842da85fd52350c4b42ce",
+      "size": 1252
+    },
+    {
+      "path": "config/faunify-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7a0d5012f26f9606205906675407189b274c72b3.toml",
+      "sha1": "7a0d5012f26f9606205906675407189b274c72b3",
+      "size": 1016
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f51892b455db816f277be741ae1b282ba6c1596d.toml",
+      "sha1": "f51892b455db816f277be741ae1b282ba6c1596d",
+      "size": 1515
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/639d5e69ea5cb1da413f82aec2484e390cb5c57c.toml",
+      "sha1": "639d5e69ea5cb1da413f82aec2484e390cb5c57c",
+      "size": 623
+    },
+    {
+      "path": "config/forge-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/55e80f51f0c9cf66de1f95c4d775b24dc59627a1.toml",
+      "sha1": "55e80f51f0c9cf66de1f95c4d775b24dc59627a1",
+      "size": 1628
+    },
+    {
+      "path": "config/framedblocks-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2ba6af2c2c31248531b3006639a2e14317ac028e.toml",
+      "sha1": "2ba6af2c2c31248531b3006639a2e14317ac028e",
+      "size": 5520
+    },
+    {
+      "path": "config/framedblocks-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f8efa1a3390a49582897e7db97f163ee62e97c01.toml",
+      "sha1": "f8efa1a3390a49582897e7db97f163ee62e97c01",
+      "size": 93
+    },
+    {
+      "path": "config/fruitsdelight-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bafd5dd9db9919d2ae5989df4c7a4f133cfa45fe.toml",
+      "sha1": "bafd5dd9db9919d2ae5989df4c7a4f133cfa45fe",
+      "size": 933
+    },
+    {
+      "path": "config/gbook-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/504b558457bec9be0eaa4621a5780dbbd59886bb.toml",
+      "sha1": "504b558457bec9be0eaa4621a5780dbbd59886bb",
+      "size": 638
+    },
+    {
+      "path": "config/good_backpacks/backpacks.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/42fd016fed416daed06a18a03d5bcb25d8c2504d.json",
+      "sha1": "42fd016fed416daed06a18a03d5bcb25d8c2504d",
+      "size": 5594
+    },
+    {
+      "path": "config/handson_delight-book.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e4fbd9a57a0ff5e6ab8fdac9b87e4783218bb39e.properties",
+      "sha1": "e4fbd9a57a0ff5e6ab8fdac9b87e4783218bb39e",
+      "size": 137
+    },
+    {
+      "path": "config/handson_delight.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/283c3c78b3694c08a86f248b702e8451f5c4c3e4.properties",
+      "sha1": "283c3c78b3694c08a86f248b702e8451f5c4c3e4",
+      "size": 920
+    },
+    {
+      "path": "config/herbalbrews.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/5ddef69e82cbbc4bb5b5fb1953a35f405137b330.toml",
+      "sha1": "5ddef69e82cbbc4bb5b5fb1953a35f405137b330",
+      "size": 742
+    },
+    {
+      "path": "config/hourglass-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/861e5f17a83e53470c86a492bc2cf266e6988894.toml",
+      "sha1": "861e5f17a83e53470c86a492bc2cf266e6988894",
+      "size": 709
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/adcb21b0ad5f7f1c124517ff64fc701a737e4ea1.json",
+      "sha1": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1",
+      "size": 1060
+    },
+    {
+      "path": "config/immersive_eating.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/00bc8ff9d8ded72715f72190918f87582b3ccb69.toml",
+      "sha1": "00bc8ff9d8ded72715f72190918f87582b3ccb69",
+      "size": 87
+    },
+    {
+      "path": "config/immersive_melodies.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/792e0cc141e5aa55af8ed6c3a8cd8bf1b4a4ea17.json",
+      "sha1": "792e0cc141e5aa55af8ed6c3a8cd8bf1b4a4ea17",
+      "size": 993
+    },
+    {
+      "path": "config/instrument_configs.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d5886a0f7a6444a40feff9c42ce9769e07f9bbf3.toml",
+      "sha1": "d5886a0f7a6444a40feff9c42ce9769e07f9bbf3",
+      "size": 1668
+    },
+    {
+      "path": "config/inventory_particles.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ae1ee59c26deb84da0846c794bbe43593d08eac8.json5",
+      "sha1": "ae1ee59c26deb84da0846c794bbe43593d08eac8",
+      "size": 1674
+    },
+    {
+      "path": "config/itemphysic-client.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f9f0de7703ad570f248d99a50d61083b2d124950.json",
+      "sha1": "f9f0de7703ad570f248d99a50d61083b2d124950",
+      "size": 654
+    },
+    {
+      "path": "config/iwannaskate-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f8102c85f2e65390b51517cea510a4d9b015eeea.toml",
+      "sha1": "f8102c85f2e65390b51517cea510a4d9b015eeea",
+      "size": 1550
+    },
+    {
+      "path": "config/iwannaskate-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b658ee0c6550710387d67cfeffe000863ff806d3.toml",
+      "sha1": "b658ee0c6550710387d67cfeffe000863ff806d3",
+      "size": 1839
+    },
+    {
+      "path": "config/justzoom/config.txt",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b56d2ded73dba6e7f72a81d1383e0f869f65c030.txt",
+      "sha1": "b56d2ded73dba6e7f72a81d1383e0f869f65c030",
+      "size": 474
+    },
+    {
+      "path": "config/kaleidoscope_cookery-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4f9e4523766949c84becfa0502aedc3217639c16.toml",
+      "sha1": "4f9e4523766949c84becfa0502aedc3217639c16",
+      "size": 118
+    },
+    {
+      "path": "config/kaleidoscope_cookery-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7a9af9c75d4d15f024e73c42b81e4b75ee8aae7e.toml",
+      "sha1": "7a9af9c75d4d15f024e73c42b81e4b75ee8aae7e",
+      "size": 1227
+    },
+    {
+      "path": "config/kaleidoscope_grilling-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6a7eb5d831b79ebb100dd9609070243fb315231a.toml",
+      "sha1": "6a7eb5d831b79ebb100dd9609070243fb315231a",
+      "size": 3784
+    },
+    {
+      "path": "config/kaleidoscope_tavern-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c3baa081ae7a672b81ae40c3a6ef3e743d94b73e.toml",
+      "sha1": "c3baa081ae7a672b81ae40c3a6ef3e743d94b73e",
+      "size": 871
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/02adaf2602f1ba03a9352db3d10a6fac3a02aea5.local",
+      "sha1": "02adaf2602f1ba03a9352db3d10a6fac3a02aea5",
+      "size": 369
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/42badc338e767559db38a67bd3e8020a92000e56.local",
+      "sha1": "42badc338e767559db38a67bd3e8020a92000e56",
+      "size": 426
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/adf2ded54b4952ca83af26a1217e2c5db8ac1429.local",
+      "sha1": "adf2ded54b4952ca83af26a1217e2c5db8ac1429",
+      "size": 313
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9c324fb4d33106366e6cbb5400c8c34f11539d34.local",
+      "sha1": "9c324fb4d33106366e6cbb5400c8c34f11539d34",
+      "size": 322
+    },
+    {
+      "path": "config/l2_configs/l2library-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0bb0b788d45f2a594ab019bbc8bae3b74440c88b.toml",
+      "sha1": "0bb0b788d45f2a594ab019bbc8bae3b74440c88b",
+      "size": 502
+    },
+    {
+      "path": "config/l2_configs/l2library-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/572b067ea256a987a6a39fcccd1214c367b6fa51.toml",
+      "sha1": "572b067ea256a987a6a39fcccd1214c367b6fa51",
+      "size": 70
+    },
+    {
+      "path": "config/LauretteDisplay/client.yml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d8f0fe5d66a32a9633d68207e7d218de347b9d46.yml",
+      "sha1": "d8f0fe5d66a32a9633d68207e7d218de347b9d46",
+      "size": 1096
+    },
+    {
+      "path": "config/libtooltips-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2887c10187d270ef62011cfb73bb3f67aac17d23.toml",
+      "sha1": "2887c10187d270ef62011cfb73bb3f67aac17d23",
+      "size": 159
+    },
+    {
+      "path": "config/livestock-overhaul-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a1647baa489a8f27580f74b6f1d2b9cca6747160.toml",
+      "sha1": "a1647baa489a8f27580f74b6f1d2b9cca6747160",
+      "size": 2046
+    },
+    {
+      "path": "config/livestock-overhaul-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/058a9654a4aacc882e3efa8da6ce1ab1e9a14e79.toml",
+      "sha1": "058a9654a4aacc882e3efa8da6ce1ab1e9a14e79",
+      "size": 10462
+    },
+    {
+      "path": "config/livestock-overhaul-extras-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/77a90731c63d850dfedf9e35bae1718a45a557bf.toml",
+      "sha1": "77a90731c63d850dfedf9e35bae1718a45a557bf",
+      "size": 104
+    },
+    {
+      "path": "config/livestock-overhaul-extras-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1b452480bfa9c7be48fbae9f73aba9400d520dd4.toml",
+      "sha1": "1b452480bfa9c7be48fbae9f73aba9400d520dd4",
+      "size": 5345
+    },
+    {
+      "path": "config/livestock-overhaul-pets-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2c3bde1830df628604c2a08c44725413a9ed47e8.toml",
+      "sha1": "2c3bde1830df628604c2a08c44725413a9ed47e8",
+      "size": 200
+    },
+    {
+      "path": "config/livestock-overhaul-pets-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3346b5a26c229f8b1add3289daff3f3877724719.toml",
+      "sha1": "3346b5a26c229f8b1add3289daff3f3877724719",
+      "size": 1077
+    },
+    {
+      "path": "config/meadow.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a0f2560d547320bcf6f2e4bd1a017b4ed1f3492d.toml",
+      "sha1": "a0f2560d547320bcf6f2e4bd1a017b4ed1f3492d",
+      "size": 233
+    },
+    {
+      "path": "config/mighty_mail.server.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3198e1fb118d8004d05492b7b9060b6e05b89dea.toml",
+      "sha1": "3198e1fb118d8004d05492b7b9060b6e05b89dea",
+      "size": 1394
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/046452d3af87f5c1fd5de5650e3d1b73c930fd92.toml",
+      "sha1": "046452d3af87f5c1fd5de5650e3d1b73c930fd92",
+      "size": 107
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8225b3986d20dfd9970570fb269fed37995a19ff.properties",
+      "sha1": "8225b3986d20dfd9970570fb269fed37995a19ff",
+      "size": 6696
+    },
+    {
+      "path": "config/moonlight-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2b7b74e7a52aa0863a6d8d92ceca1e7e5dc247be.toml",
+      "sha1": "2b7b74e7a52aa0863a6d8d92ceca1e7e5dc247be",
+      "size": 1027
+    },
+    {
+      "path": "config/moonlight-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ad306d35d661dfff2a752674eb4b8e05f05f1c8e.toml",
+      "sha1": "ad306d35d661dfff2a752674eb4b8e05f05f1c8e",
+      "size": 1023
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/651b3e4db2d430dc1da3566b2984b264061a6794.cfg",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794",
+      "size": 135
+    },
+    {
+      "path": "config/movingelevators-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f0df7f7ff9972b874c4bb40ec72579bcec345888.toml",
+      "sha1": "f0df7f7ff9972b874c4bb40ec72579bcec345888",
+      "size": 595
+    },
+    {
+      "path": "config/msp-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/50a413d27626eed9393e8eb63aed6de0cf295fa1.toml",
+      "sha1": "50a413d27626eed9393e8eb63aed6de0cf295fa1",
+      "size": 98
+    },
+    {
+      "path": "config/oculus.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ba80b2480c420b4dfab033ab71de11287c4274f3.properties",
+      "sha1": "ba80b2480c420b4dfab033ab71de11287c4274f3",
+      "size": 277
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7a4bb61f4df82856eab761f563183af195e193ab.properties",
+      "sha1": "7a4bb61f4df82856eab761f563183af195e193ab",
+      "size": 488
+    },
+    {
+      "path": "config/particular-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/18c3ae435e814b26a00a5b2ee90452a5da07e0f0.toml",
+      "sha1": "18c3ae435e814b26a00a5b2ee90452a5da07e0f0",
+      "size": 5347
+    },
+    {
+      "path": "config/patchouli-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e4987ed22204ca092b2d62a5fa1a065fe88fd9b2.toml",
+      "sha1": "e4987ed22204ca092b2d62a5fa1a065fe88fd9b2",
+      "size": 1091
+    },
+    {
+      "path": "config/pehkui-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/50ccb3af7b7fc2103f3f34de24a7c0564fc8a997.toml",
+      "sha1": "50ccb3af7b7fc2103f3f34de24a7c0564fc8a997",
+      "size": 138
+    },
+    {
+      "path": "config/pehkui-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c11b9ccc2be7db28ea07b48af4ff9b1822082c7b.toml",
+      "sha1": "c11b9ccc2be7db28ea07b48af4ff9b1822082c7b",
+      "size": 407
+    },
+    {
+      "path": "config/perfectplushieapi-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c887b88351281bfc6e573d1eb3689215ef436c59.toml",
+      "sha1": "c887b88351281bfc6e573d1eb3689215ef436c59",
+      "size": 1021
+    },
+    {
+      "path": "config/plasmovoice/client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4d78dbdc0731932c74a70e414acf38f5e8b39da6.toml",
+      "sha1": "4d78dbdc0731932c74a70e414acf38f5e8b39da6",
+      "size": 1647
+    },
+    {
+      "path": "config/playerrevive-client.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1b8b6d8f571b442eaa92f6c24c995c4b4d1275fa.json",
+      "sha1": "1b8b6d8f571b442eaa92f6c24c995c4b4d1275fa",
+      "size": 131
+    },
+    {
+      "path": "config/polymorph-integrations.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d55bad6049b27267217efb2e12c1f4ac0058f35b.toml",
+      "sha1": "d55bad6049b27267217efb2e12c1f4ac0058f35b",
+      "size": 333
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0b19ea00344a54de06114aa1a0f1d4bec95782d1.toml",
+      "sha1": "0b19ea00344a54de06114aa1a0f1d4bec95782d1",
+      "size": 619
+    },
+    {
+      "path": "config/presencefootsteps/userconfig.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/796807ffbe5dadcb52bb925079895c166db21973.json",
+      "sha1": "796807ffbe5dadcb52bb925079895c166db21973",
+      "size": 250
+    },
+    {
+      "path": "config/proximitytextchat-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/96ae88d2f980bc0646cddc11c92b729d5a0745a9.toml",
+      "sha1": "96ae88d2f980bc0646cddc11c92b729d5a0745a9",
+      "size": 479
+    },
+    {
+      "path": "config/quicknick-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2508153681659a0a24fcfc4cdb75df6916d6c458.toml",
+      "sha1": "2508153681659a0a24fcfc4cdb75df6916d6c458",
+      "size": 285
+    },
+    {
+      "path": "config/refurbished_furniture.client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/97a416665fd9da84613b7520f2d7668df5b03260.toml",
+      "sha1": "97a416665fd9da84613b7520f2d7668df5b03260",
+      "size": 1177
+    },
+    {
+      "path": "config/refurbished_furniture.server.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2731e4a19bf4f787e3a9afca3f4cdcb365626f60.toml",
+      "sha1": "2731e4a19bf4f787e3a9afca3f4cdcb365626f60",
+      "size": 8209
+    },
+    {
+      "path": "config/replaymod.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6c8d3085ceb2cfec740b2eac3543c8592182be0a.json",
+      "sha1": "6c8d3085ceb2cfec740b2eac3543c8592182be0a",
+      "size": 1738
+    },
+    {
+      "path": "config/rightclickharvest.json5",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/803dc786a30a123759cd83d2e8f38d74f947c674.json5",
+      "sha1": "803dc786a30a123759cd83d2e8f38d74f947c674",
+      "size": 609
+    },
+    {
+      "path": "config/saturn-optimizations.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/17fb4fe9d04bcbe01b3a569885c510bf5168cc7e.toml",
+      "sha1": "17fb4fe9d04bcbe01b3a569885c510bf5168cc7e",
+      "size": 445
+    },
+    {
+      "path": "config/scholar-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e8697c2f2cc3e9b4b3dd18ebf6dc0682adfbc350.toml",
+      "sha1": "e8697c2f2cc3e9b4b3dd18ebf6dc0682adfbc350",
+      "size": 863
+    },
+    {
+      "path": "config/scholar-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ce38fbdfbc01923c2c7ab153898b7a5324beb18b.toml",
+      "sha1": "ce38fbdfbc01923c2c7ab153898b7a5324beb18b",
+      "size": 2772
+    },
+    {
+      "path": "config/seamsandstitches-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/75fb2a960afef0b9b3aebe72271fc01bd851a012.toml",
+      "sha1": "75fb2a960afef0b9b3aebe72271fc01bd851a012",
+      "size": 2011
+    },
+    {
+      "path": "config/selling_bin-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/967cbba10b98ff3b8f8a5ac42d5389f5d2b85d7e.toml",
+      "sha1": "967cbba10b98ff3b8f8a5ac42d5389f5d2b85d7e",
+      "size": 133
+    },
+    {
+      "path": "config/sereneseasons/fertility.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/14b9e3be4a982461c991df82f8abf7da46a3ceef.toml",
+      "sha1": "14b9e3be4a982461c991df82f8abf7da46a3ceef",
+      "size": 485
+    },
+    {
+      "path": "config/sereneseasons/seasons.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/32e21a06f6dd0ea9bb1944740edb16f653656a55.toml",
+      "sha1": "32e21a06f6dd0ea9bb1944740edb16f653656a55",
+      "size": 6778
+    },
+    {
+      "path": "config/skinlayers.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/57238b825dde794f98e893535b2f7aafd2b22492.json",
+      "sha1": "57238b825dde794f98e893535b2f7aafd2b22492",
+      "size": 497
+    },
+    {
+      "path": "config/sodiumdynamiclights-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bbccaf268c2a66768043b7691ff6695618afeb04.toml",
+      "sha1": "bbccaf268c2a66768043b7691ff6695618afeb04",
+      "size": 656
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/63e8843f243c38bc7aa44d99ce4f562991890350.properties",
+      "sha1": "63e8843f243c38bc7aa44d99ce4f562991890350",
+      "size": 4831
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a6966460e3f84662bcbeaa1173f02bb77d3e927e.properties",
+      "sha1": "a6966460e3f84662bcbeaa1173f02bb77d3e927e",
+      "size": 4713
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/229ca13bb7ffc46d7bf536931ba7ff7be4cbf4f8.properties",
+      "sha1": "229ca13bb7ffc46d7bf536931ba7ff7be4cbf4f8",
+      "size": 100592
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bc6adf6b58f7f1e96c3f6ea4766c7faf2c84f24e.properties",
+      "sha1": "bc6adf6b58f7f1e96c3f6ea4766c7faf2c84f24e",
+      "size": 5102
+    },
+    {
+      "path": "config/spark/config.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/33b6644f61573b11848cde9419529737418e0207.json",
+      "sha1": "33b6644f61573b11848cde9419529737418e0207",
+      "size": 117
+    },
+    {
+      "path": "config/starcatcher-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b35f40c19f7bed4e368c06caba297f6127affb0c.toml",
+      "sha1": "b35f40c19f7bed4e368c06caba297f6127affb0c",
+      "size": 1664
+    },
+    {
+      "path": "config/stardew_fishing-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/02b03a054d45fc58cab05054284385d441c34a21.toml",
+      "sha1": "02b03a054d45fc58cab05054284385d441c34a21",
+      "size": 253
+    },
+    {
+      "path": "config/supplementaries-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/75017071d54dd657969cac899bd191c3c3edb884.toml",
+      "sha1": "75017071d54dd657969cac899bd191c3c3edb884",
+      "size": 9368
+    },
+    {
+      "path": "config/supplementaries-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9bf4e043e3e525a748b4736cb01be3339e98fedd.toml",
+      "sha1": "9bf4e043e3e525a748b4736cb01be3339e98fedd",
+      "size": 24952
+    },
+    {
+      "path": "config/swem/swem-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2be5d037e3994cc2c161a8574cd50afc739952c4.toml",
+      "sha1": "2be5d037e3994cc2c161a8574cd50afc739952c4",
+      "size": 1437
+    },
+    {
+      "path": "config/swem/swem-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d3bfc8a9937d08f16b6b108ae1765e3fa346cb29.toml",
+      "sha1": "d3bfc8a9937d08f16b6b108ae1765e3fa346cb29",
+      "size": 418
+    },
+    {
+      "path": "config/swem/swem-recipe-control.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dafd89a1aceb1b3bfd0c2e86a1a894430dcf535d.toml",
+      "sha1": "dafd89a1aceb1b3bfd0c2e86a1a894430dcf535d",
+      "size": 1776
+    },
+    {
+      "path": "config/swemcull-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6a0770ff8c949bbffbced6f0aeb9a592ecd8bd9c.toml",
+      "sha1": "6a0770ff8c949bbffbced6f0aeb9a592ecd8bd9c",
+      "size": 9087
+    },
+    {
+      "path": "config/terrablender.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9170b19e75cded7b1d6229f44f1abb43a256d863.toml",
+      "sha1": "9170b19e75cded7b1d6229f44f1abb43a256d863",
+      "size": 552
+    },
+    {
+      "path": "config/tinymultiblocklib-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/cabeaeff28021e6712e60e68ba6727f9e5d1da7c.toml",
+      "sha1": "cabeaeff28021e6712e60e68ba6727f9e5d1da7c",
+      "size": 330
+    },
+    {
+      "path": "config/tobacconistmod-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0a10de68089be3033ba9260932fc28da21fc2840.toml",
+      "sha1": "0a10de68089be3033ba9260932fc28da21fc2840",
+      "size": 115
+    },
+    {
+      "path": "config/tobacconistmod-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f9d4eaa697533d613cb070f5a3ee574dba531cc8.toml",
+      "sha1": "f9d4eaa697533d613cb070f5a3ee574dba531cc8",
+      "size": 202
+    },
+    {
+      "path": "config/transition.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8b50cd4b9956dc3443acd38e47f80e23ff7712f5.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "size": 97
+    },
+    {
+      "path": "config/trender.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8b2dd1fd2ca9c7dc83354cd2c649c486864cea76.json",
+      "sha1": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76",
+      "size": 44
+    },
+    {
+      "path": "config/vinery.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8317aa1c5dced88d7aea87c7c9beee098b768350.toml",
+      "sha1": "8317aa1c5dced88d7aea87c7c9beee098b768350",
+      "size": 2933
+    },
+    {
+      "path": "config/voicechat/category-volumes.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c9f8fd05a81e609071657f5c4c27d5cd377c5b12.properties",
+      "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
+      "size": 46
+    },
+    {
+      "path": "config/voicechat/translations.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3.properties",
+      "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
+      "size": 1182
+    },
+    {
+      "path": "config/voicechat/voicechat-client.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/461b891a94d3208e9604acaf1230d644b842b4c3.properties",
+      "sha1": "461b891a94d3208e9604acaf1230d644b842b4c3",
+      "size": 5175
+    },
+    {
+      "path": "config/voicechat/voicechat-server.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/61fbc995878355936df3ce33eddea46d9c8470a0.properties",
+      "sha1": "61fbc995878355936df3ce33eddea46d9c8470a0",
+      "size": 3072
+    },
+    {
+      "path": "config/voicechat-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6a87c562a167f9b5faf95bf1f446422f887ff96a.toml",
+      "sha1": "6a87c562a167f9b5faf95bf1f446422f887ff96a",
+      "size": 94
+    },
+    {
+      "path": "config/waterframes-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/458da7e950195b2b6d1c04d57a6c433caf482d94.toml",
+      "sha1": "458da7e950195b2b6d1c04d57a6c433caf482d94",
+      "size": 1034
+    },
+    {
+      "path": "config/watut-client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/33ae71610a948dcf58759ce195a4e7dd404ae522.toml",
+      "sha1": "33ae71610a948dcf58759ce195a4e7dd404ae522",
+      "size": 3236
+    },
+    {
+      "path": "config/watut-common.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d3e0021b6085144229ef72fe350a0fcd4bda4a41.toml",
+      "sha1": "d3e0021b6085144229ef72fe350a0fcd4bda4a41",
+      "size": 154
+    },
+    {
+      "path": "config/watut-item-arm-adjustments.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2cfa88c57c35df26af1391acb7f2f8eb8abd53ab.json",
+      "sha1": "2cfa88c57c35df26af1391acb7f2f8eb8abd53ab",
+      "size": 3367
+    },
+    {
+      "path": "config/watut-server.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d2f0dac6010bcb94c8a46e71f609aeb6b3acc53d.toml",
+      "sha1": "d2f0dac6010bcb94c8a46e71f609aeb6b3acc53d",
+      "size": 2880
+    },
+    {
+      "path": "config/wildernature.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/42fb43b9374982d03dc112c51e333298ea0f4f16.toml",
+      "sha1": "42fb43b9374982d03dc112c51e333298ea0f4f16",
+      "size": 3211
+    },
+    {
+      "path": "config/WildfireGender/client.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dfb24c25d81e8f44feb3041be3c3164fe2def41b.toml",
+      "sha1": "dfb24c25d81e8f44feb3041be3c3164fe2def41b",
+      "size": 300
+    },
+    {
+      "path": "config/windy-config.toml",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bf57fbf91a0ef1504e794a3f71544f9cbaba595b.toml",
+      "sha1": "bf57fbf91a0ef1504e794a3f71544f9cbaba595b",
+      "size": 1844
+    },
+    {
+      "path": "config/worldedit/worldedit.properties",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/629f8ed6a1f82f088ccba4a43f84f3d107cc4485.properties",
+      "sha1": "629f8ed6a1f82f088ccba4a43f84f3d107cc4485",
+      "size": 2541
+    },
+    {
+      "path": "emotes/Admire.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/532f4e335f05f163e94287ef302c3722f99fe758.emotecraft",
+      "sha1": "532f4e335f05f163e94287ef302c3722f99fe758",
+      "size": 77082
+    },
+    {
+      "path": "emotes/Apologize.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7e266a2bc75ed05975a18decc45e22948f9627fc.emotecraft",
+      "sha1": "7e266a2bc75ed05975a18decc45e22948f9627fc",
+      "size": 68447
+    },
+    {
+      "path": "emotes/Arms akimbo.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/adef82df91dc6addd71c0ad48b6e3b3fc8455308.emotecraft",
+      "sha1": "adef82df91dc6addd71c0ad48b6e3b3fc8455308",
+      "size": 39606
+    },
+    {
+      "path": "emotes/Be sad.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b5404bcb177f4a2ec9ba4a3da6923390f992f0c0.emotecraft",
+      "sha1": "b5404bcb177f4a2ec9ba4a3da6923390f992f0c0",
+      "size": 78295
+    },
+    {
+      "path": "emotes/Blow kiss.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/91633b9ff00a622af97f5a7031653db1af6ec58b.emotecraft",
+      "sha1": "91633b9ff00a622af97f5a7031653db1af6ec58b",
+      "size": 54394
+    },
+    {
+      "path": "emotes/Bored sit.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/420fd305b17000adf507a2f4862419128e741fa7.emotecraft",
+      "sha1": "420fd305b17000adf507a2f4862419128e741fa7",
+      "size": 89821
+    },
+    {
+      "path": "emotes/Bow.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1f147b94232c21fdebf580e1d4b25d827fd3756a.emotecraft",
+      "sha1": "1f147b94232c21fdebf580e1d4b25d827fd3756a",
+      "size": 81880
+    },
+    {
+      "path": "emotes/Combat stance with a sword.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e119009f13713d4a1fae21db6d366b0bc9bbfd0c.emotecraft",
+      "sha1": "e119009f13713d4a1fae21db6d366b0bc9bbfd0c",
+      "size": 93556
+    },
+    {
+      "path": "emotes/cool sit.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b1e0ea87f4fcecaffccf19a5e9245dad1f13971b.emotecraft",
+      "sha1": "b1e0ea87f4fcecaffccf19a5e9245dad1f13971b",
+      "size": 32018
+    },
+    {
+      "path": "emotes/Cry.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e29e79853f881250612e8eef34af45b955b09b62.emotecraft",
+      "sha1": "e29e79853f881250612e8eef34af45b955b09b62",
+      "size": 62799
+    },
+    {
+      "path": "emotes/Dramatic lay.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bfebb52b792528c684aa0f24e48a6bd771b9e4c7.emotecraft",
+      "sha1": "bfebb52b792528c684aa0f24e48a6bd771b9e4c7",
+      "size": 60169
+    },
+    {
+      "path": "emotes/Fatigue.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dfe2518c93b5c939900e321132308504cb203e85.emotecraft",
+      "sha1": "dfe2518c93b5c939900e321132308504cb203e85",
+      "size": 83614
+    },
+    {
+      "path": "emotes/Fold hands in front.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/53185e5dd62eba934553fc6f0b7c42a4fcbc360c.emotecraft",
+      "sha1": "53185e5dd62eba934553fc6f0b7c42a4fcbc360c",
+      "size": 53500
+    },
+    {
+      "path": "emotes/Formal greeting.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3bb11b994dc31fc5ddc06e4e2c37195c4df577cf.emotecraft",
+      "sha1": "3bb11b994dc31fc5ddc06e4e2c37195c4df577cf",
+      "size": 58691
+    },
+    {
+      "path": "emotes/Hands behind the back.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/fc3fb254e65e185af9fc00018087c74dddd6b489.emotecraft",
+      "sha1": "fc3fb254e65e185af9fc00018087c74dddd6b489",
+      "size": 36512
+    },
+    {
+      "path": "emotes/Handstand push-ups.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2e50ec3df75f8b3d9e53c1958f55a76db4f382e9.emotecraft",
+      "sha1": "2e50ec3df75f8b3d9e53c1958f55a76db4f382e9",
+      "size": 86262
+    },
+    {
+      "path": "emotes/Headpat.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/28f7b8fade7f4c7c324b93f9bb661cc272e2ce25.emotecraft",
+      "sha1": "28f7b8fade7f4c7c324b93f9bb661cc272e2ce25",
+      "size": 71756
+    },
+    {
+      "path": "emotes/Hello.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/16c093cb10bb829811a90cc7da70506a3f97f47d.emotecraft",
+      "sha1": "16c093cb10bb829811a90cc7da70506a3f97f47d",
+      "size": 44542
+    },
+    {
+      "path": "emotes/Hug.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3f23147ad7b60d982e2658073e178affdb1ce6e3.emotecraft",
+      "sha1": "3f23147ad7b60d982e2658073e178affdb1ce6e3",
+      "size": 73152
+    },
+    {
+      "path": "emotes/json_export/cool sit.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c7a76eeb35d35f55bc0376459d535df93571bd61.json",
+      "sha1": "c7a76eeb35d35f55bc0376459d535df93571bd61",
+      "size": 9116
+    },
+    {
+      "path": "emotes/json_export/cool sit.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f248972ff92786ba2bcf8fb3cf8c496d361b6891.png",
+      "sha1": "f248972ff92786ba2bcf8fb3cf8c496d361b6891",
+      "size": 31067
+    },
+    {
+      "path": "emotes/json_export/Dramatic lay.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f847e9ab0e56130a244bcbed2498f0e57cadcc61.json",
+      "sha1": "f847e9ab0e56130a244bcbed2498f0e57cadcc61",
+      "size": 9275
+    },
+    {
+      "path": "emotes/json_export/Dramatic lay.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/85fb0b6fa220c422d2d5f00fac9f6a9e2b7d7b84.png",
+      "sha1": "85fb0b6fa220c422d2d5f00fac9f6a9e2b7d7b84",
+      "size": 59191
+    },
+    {
+      "path": "emotes/json_export/HandBack.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/89887ddfefd5d2232dd47622852f1343a464b5c3.json",
+      "sha1": "89887ddfefd5d2232dd47622852f1343a464b5c3",
+      "size": 1720
+    },
+    {
+      "path": "emotes/json_export/HandBack.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/eff4357ec19665818456cb4179473ce472d9a65c.png",
+      "sha1": "eff4357ec19665818456cb4179473ce472d9a65c",
+      "size": 35591
+    },
+    {
+      "path": "emotes/json_export/Handstand push-ups.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/cad31f1114aff1ac4e3ac74d0656e2d1e5525102.json",
+      "sha1": "cad31f1114aff1ac4e3ac74d0656e2d1e5525102",
+      "size": 73133
+    },
+    {
+      "path": "emotes/json_export/Handstand push-ups.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/572439aef2617242a20b32642a642ceb643209ac.png",
+      "sha1": "572439aef2617242a20b32642a642ceb643209ac",
+      "size": 80662
+    },
+    {
+      "path": "emotes/json_export/Headpat.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/abe7001c0ddd659bd7b83bd16d57256e8f11b538.json",
+      "sha1": "abe7001c0ddd659bd7b83bd16d57256e8f11b538",
+      "size": 15013
+    },
+    {
+      "path": "emotes/json_export/Headpat.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/866c8f434d78fdd133f1f6467a5a764251deb520.png",
+      "sha1": "866c8f434d78fdd133f1f6467a5a764251deb520",
+      "size": 70387
+    },
+    {
+      "path": "emotes/json_export/Hug.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/d12fb9e773c896ea0fc39d8b0d2c835b9d0d4587.json",
+      "sha1": "d12fb9e773c896ea0fc39d8b0d2c835b9d0d4587",
+      "size": 15333
+    },
+    {
+      "path": "emotes/json_export/Hug.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2d76d6565eacb8da5ed59a3486f0c5396ef802e3.png",
+      "sha1": "2d76d6565eacb8da5ed59a3486f0c5396ef802e3",
+      "size": 71754
+    },
+    {
+      "path": "emotes/json_export/Jumping Jacks.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/519477ecb3e8a27ad71b39b1d842f5ae739617ea.json",
+      "sha1": "519477ecb3e8a27ad71b39b1d842f5ae739617ea",
+      "size": 27925
+    },
+    {
+      "path": "emotes/json_export/lean.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/dfa255e05d00d58537b8ca4ae8da58b60d484951.json",
+      "sha1": "dfa255e05d00d58537b8ca4ae8da58b60d484951",
+      "size": 8268
+    },
+    {
+      "path": "emotes/json_export/lean.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/bc3c491f4e9c929da75cc84b9359d47bfe567cf8.png",
+      "sha1": "bc3c491f4e9c929da75cc84b9359d47bfe567cf8",
+      "size": 30118
+    },
+    {
+      "path": "emotes/json_export/Read a book.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/30db8697783717fd90e22fcb4284e032053835b6.json",
+      "sha1": "30db8697783717fd90e22fcb4284e032053835b6",
+      "size": 453778
+    },
+    {
+      "path": "emotes/json_export/Read a book.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a1120352230f675d955c3112facf66c41af38bd8.png",
+      "sha1": "a1120352230f675d955c3112facf66c41af38bd8",
+      "size": 68171
+    },
+    {
+      "path": "emotes/json_export/Rest.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/be90416362d71820137d1ed4e15cb19a26749f1c.json",
+      "sha1": "be90416362d71820137d1ed4e15cb19a26749f1c",
+      "size": 8816
+    },
+    {
+      "path": "emotes/json_export/Rest.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2bcf4ef2178b59cb7ddce7c61151c7db1e39e87b.png",
+      "sha1": "2bcf4ef2178b59cb7ddce7c61151c7db1e39e87b",
+      "size": 55926
+    },
+    {
+      "path": "emotes/json_export/Sitting with knees to the chest.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/9d29682726e57fa62e2a10ce7d178c95c07db6b0.json",
+      "sha1": "9d29682726e57fa62e2a10ce7d178c95c07db6b0",
+      "size": 66567
+    },
+    {
+      "path": "emotes/json_export/Sitting with knees to the chest.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/558c0e905b2680baccff4a2ca3baa32e52a7daa2.png",
+      "sha1": "558c0e905b2680baccff4a2ca3baa32e52a7daa2",
+      "size": 103669
+    },
+    {
+      "path": "emotes/json_export/Stretching.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/6f2c5c98ce5a552e70d86ddd5055f6cbcfc38072.json",
+      "sha1": "6f2c5c98ce5a552e70d86ddd5055f6cbcfc38072",
+      "size": 33511
+    },
+    {
+      "path": "emotes/json_export/Stretching.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3d3c63b737e9335779b4b8b50dbb678d0198a722.png",
+      "sha1": "3d3c63b737e9335779b4b8b50dbb678d0198a722",
+      "size": 56872
+    },
+    {
+      "path": "emotes/json_export/The shepherd is sleeping.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/966431c2f4b97c5ef073a6146d65c9ee6d4cf57f.json",
+      "sha1": "966431c2f4b97c5ef073a6146d65c9ee6d4cf57f",
+      "size": 5455
+    },
+    {
+      "path": "emotes/json_export/The shepherd is sleeping.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4af90a90589cd16cd77a6ebc024ea4c6d2e10191.png",
+      "sha1": "4af90a90589cd16cd77a6ebc024ea4c6d2e10191",
+      "size": 78099
+    },
+    {
+      "path": "emotes/json_export/Thinking.json",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/2cc178d52414960981f2e0074fff0316cced79ab.json",
+      "sha1": "2cc178d52414960981f2e0074fff0316cced79ab",
+      "size": 80190
+    },
+    {
+      "path": "emotes/json_export/Thinking.png",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/cc46cd0c692ed480f6ef931cf008818a62fca1b8.png",
+      "sha1": "cc46cd0c692ed480f6ef931cf008818a62fca1b8",
+      "size": 121345
+    },
+    {
+      "path": "emotes/Jumping Jacks.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e5f7a736004ee5d3917d96c7c1e29a9613c4da02.emotecraft",
+      "sha1": "e5f7a736004ee5d3917d96c7c1e29a9613c4da02",
+      "size": 2324
+    },
+    {
+      "path": "emotes/Kneel down on one knee.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/7d043834b5b9c9e5f023c69141387efe2d50bc96.emotecraft",
+      "sha1": "7d043834b5b9c9e5f023c69141387efe2d50bc96",
+      "size": 67591
+    },
+    {
+      "path": "emotes/Lay on your belly.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b6a69e810bae84b2530eb9cbdbd299f7dc416f65.emotecraft",
+      "sha1": "b6a69e810bae84b2530eb9cbdbd299f7dc416f65",
+      "size": 59740
+    },
+    {
+      "path": "emotes/lean.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/cc7d586102cf2b5a2e35b2c59cfbac0ef144cc67.emotecraft",
+      "sha1": "cc7d586102cf2b5a2e35b2c59cfbac0ef144cc67",
+      "size": 31008
+    },
+    {
+      "path": "emotes/Lie with hands behind a head.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8c22beb534dfd91a7653b5557ccd7e7c3727a46b.emotecraft",
+      "sha1": "8c22beb534dfd91a7653b5557ccd7e7c3727a46b",
+      "size": 43865
+    },
+    {
+      "path": "emotes/Point directly.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/36fdcf3d412e7d0e079d15917456405f644f06bd.emotecraft",
+      "sha1": "36fdcf3d412e7d0e079d15917456405f644f06bd",
+      "size": 95137
+    },
+    {
+      "path": "emotes/Pray.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e4a6874208abd297775e774122372edc7bbc4b2a.emotecraft",
+      "sha1": "e4a6874208abd297775e774122372edc7bbc4b2a",
+      "size": 65836
+    },
+    {
+      "path": "emotes/Read a book.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f7d56fbeaf4126633152bc67b21dc1bd79aa3e56.emotecraft",
+      "sha1": "f7d56fbeaf4126633152bc67b21dc1bd79aa3e56",
+      "size": 101644
+    },
+    {
+      "path": "emotes/Rest.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/3f760e7010078e9f9a6e92dc1df41448b6929aaf.emotecraft",
+      "sha1": "3f760e7010078e9f9a6e92dc1df41448b6929aaf",
+      "size": 56859
+    },
+    {
+      "path": "emotes/Shake the dust off.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/30df793750a427e93ef27ff1a0cab62b8e8d097b.emotecraft",
+      "sha1": "30df793750a427e93ef27ff1a0cab62b8e8d097b",
+      "size": 62147
+    },
+    {
+      "path": "emotes/Shepherd is sleeping.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ace297c2382a6277ead555e74329ec63e786eeba.emotecraft",
+      "sha1": "ace297c2382a6277ead555e74329ec63e786eeba",
+      "size": 78910
+    },
+    {
+      "path": "emotes/Shrug shoulders.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/4fc81b1fd0cc7bb97f76f9efe9e31820818765a9.emotecraft",
+      "sha1": "4fc81b1fd0cc7bb97f76f9efe9e31820818765a9",
+      "size": 36572
+    },
+    {
+      "path": "emotes/Shy Nervous.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/376aef215c18bd416e177e3182fb8753bed322d6.emotecraft",
+      "sha1": "376aef215c18bd416e177e3182fb8753bed322d6",
+      "size": 403
+    },
+    {
+      "path": "emotes/Sit Adorably.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ae020bd8c82407a715fcdc77c6127d61ec671592.emotecraft",
+      "sha1": "ae020bd8c82407a715fcdc77c6127d61ec671592",
+      "size": 72538
+    },
+    {
+      "path": "emotes/Sit elegantly.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/989a70dd8dd009ec93481b4dd1fe474646a3b4cb.emotecraft",
+      "sha1": "989a70dd8dd009ec93481b4dd1fe474646a3b4cb",
+      "size": 42218
+    },
+    {
+      "path": "emotes/Sit like a boss.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b727e0e630c5de513e47f9368e2ea9d31d32fb50.emotecraft",
+      "sha1": "b727e0e630c5de513e47f9368e2ea9d31d32fb50",
+      "size": 58351
+    },
+    {
+      "path": "emotes/Sit on the throne.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/83c3cd079b32ce8240e716db5e505b0ddd8db40b.emotecraft",
+      "sha1": "83c3cd079b32ce8240e716db5e505b0ddd8db40b",
+      "size": 86100
+    },
+    {
+      "path": "emotes/Sit relaxed.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c0258d5710ec41e1e90fb01001281402cd493024.emotecraft",
+      "sha1": "c0258d5710ec41e1e90fb01001281402cd493024",
+      "size": 102635
+    },
+    {
+      "path": "emotes/Sit suggestively.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/457d79af97e4b1636888c2209090a941d450e226.emotecraft",
+      "sha1": "457d79af97e4b1636888c2209090a941d450e226",
+      "size": 79327
+    },
+    {
+      "path": "emotes/Sit with hands on knees.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/ae643e3e0958d4fd99291322faf66ccf6a93c98d.emotecraft",
+      "sha1": "ae643e3e0958d4fd99291322faf66ccf6a93c98d",
+      "size": 50770
+    },
+    {
+      "path": "emotes/Sit with swords.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1c6ce27a0744d9777b5589a5f76068f2501661ee.emotecraft",
+      "sha1": "1c6ce27a0744d9777b5589a5f76068f2501661ee",
+      "size": 95229
+    },
+    {
+      "path": "emotes/Sitting with knees to the chest.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/88619878019ccf04101bdced9bc79d371feed738.emotecraft",
+      "sha1": "88619878019ccf04101bdced9bc79d371feed738",
+      "size": 109012
+    },
+    {
+      "path": "emotes/Sleep.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/1aa7e296c7e0845740660b1f3d13c7ad56389a56.emotecraft",
+      "sha1": "1aa7e296c7e0845740660b1f3d13c7ad56389a56",
+      "size": 72245
+    },
+    {
+      "path": "emotes/Stretch out.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/a52cfd15e113116918b94f705ded0cbc8aec2264.emotecraft",
+      "sha1": "a52cfd15e113116918b94f705ded0cbc8aec2264",
+      "size": 56789
+    },
+    {
+      "path": "emotes/Stretching.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/c71dd701385d70e2e97d3a62d783094693fff22b.emotecraft",
+      "sha1": "c71dd701385d70e2e97d3a62d783094693fff22b",
+      "size": 59565
+    },
+    {
+      "path": "emotes/Take offense.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/8b5107ef6bff826c2459d9ccdad7ccefd14a7eb1.emotecraft",
+      "sha1": "8b5107ef6bff826c2459d9ccdad7ccefd14a7eb1",
+      "size": 52455
+    },
+    {
+      "path": "emotes/Tedious sit.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/26b5292a2a3e7d1bd50e3614ae2e93c1065f503d.emotecraft",
+      "sha1": "26b5292a2a3e7d1bd50e3614ae2e93c1065f503d",
+      "size": 66090
+    },
+    {
+      "path": "emotes/Thinking.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/f2982fa22d17214cd5ef2e3d6ed557a5899a8983.emotecraft",
+      "sha1": "f2982fa22d17214cd5ef2e3d6ed557a5899a8983",
+      "size": 127540
+    },
+    {
+      "path": "emotes/Tilt head.emotecraft",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/e7cd368f4f0852932c84ec5e7e6ff2780f655d6c.emotecraft",
+      "sha1": "e7cd368f4f0852932c84ec5e7e6ff2780f655d6c",
+      "size": 42117
+    }
+  ],
+  "opzioni": {
+    "darkMojangStudiosBackground": "true",
+    "renderDistance": "8",
+    "simulationDistance": "6",
+    "graphicsMode": "0",
+    "particles": "1",
+    "entityShadows": "false",
+    "enableVsync": "false",
+    "maxFps": "260",
+    "biomeBlendRadius": "0",
+    "mipmapLevels": "2",
+    "entityDistanceScaling": "0.75",
+    "renderClouds": "\"fast\"",
+    "resourcePacks": "[\"vanilla\",\"mod_resources\",\"Moonlight Mods Dynamic Assets\",\"fabric\",\"continuity:default\",\"continuity:glass_pane_culling_fix\",\"mod/neobackports:resourcepacks/blurred_menus\",\"scholar:colored_books\",\"scholar:chiseled_bookshelf_colored_books\",\"file/Texture Laurettes.zip\"]",
+    "incompatibleResourcePacks": "[]",
+    "key_key.attack": "key.mouse.left",
+    "key_key.use": "key.mouse.right",
+    "key_key.forward": "key.keyboard.w",
+    "key_key.left": "key.keyboard.a",
+    "key_key.back": "key.keyboard.s",
+    "key_key.right": "key.keyboard.d",
+    "key_key.jump": "key.keyboard.space",
+    "key_key.sneak": "key.keyboard.left.shift",
+    "key_key.sprint": "key.keyboard.left.control",
+    "key_key.drop": "key.keyboard.q",
+    "key_key.inventory": "key.keyboard.e",
+    "key_key.chat": "key.keyboard.t",
+    "key_key.playerlist": "key.keyboard.grave.accent",
+    "key_key.pickItem": "key.mouse.middle",
+    "key_key.command": "key.keyboard.slash",
+    "key_key.socialInteractions": "key.keyboard.unknown",
+    "key_key.screenshot": "key.keyboard.unknown",
+    "key_key.togglePerspective": "key.keyboard.f5",
+    "key_key.smoothCamera": "key.keyboard.unknown",
+    "key_key.fullscreen": "key.keyboard.f11",
+    "key_key.spectatorOutlines": "key.keyboard.unknown",
+    "key_key.swapOffhand": "key.keyboard.f",
+    "key_key.saveToolbarActivator": "key.keyboard.unknown",
+    "key_key.loadToolbarActivator": "key.keyboard.unknown",
+    "key_key.advancements": "key.keyboard.unknown",
+    "key_key.hotbar.1": "key.keyboard.1",
+    "key_key.hotbar.2": "key.keyboard.2",
+    "key_key.hotbar.3": "key.keyboard.3",
+    "key_key.hotbar.4": "key.keyboard.4",
+    "key_key.hotbar.5": "key.keyboard.5",
+    "key_key.hotbar.6": "key.keyboard.6",
+    "key_key.hotbar.7": "key.keyboard.7",
+    "key_key.hotbar.8": "key.keyboard.8",
+    "key_key.hotbar.9": "key.keyboard.9",
+    "key_key.entityculling.toggle": "key.keyboard.unknown",
+    "key_key.apricityui.reload": "key.keyboard.unknown",
+    "key_mod.chiselsandbits.keys.key.modded-tool.open": "key.keyboard.unknown",
+    "key_mod.chiselsandbits.keys.key.modded-tool.cycle.left": "key.keyboard.unknown",
+    "key_mod.chiselsandbits.keys.key.modded-tool.cycle.right": "key.keyboard.unknown",
+    "key_mod.chiselsandbits.keys.key.measuring-tape.reset": "key.keyboard.r:CONTROL",
+    "key_mod.chiselsandbits.keys.key.undo": "key.keyboard.z:CONTROL",
+    "key_mod.chiselsandbits.keys.key.redo": "key.keyboard.y:CONTROL",
+    "key_mod.chiselsandbits.keys.key.zoom": "key.keyboard.z",
+    "key_mod.chiselsandbits.keys.reset-caches": "key.keyboard.c",
+    "key_mod.chiselsandbits.keys.remove-from-clipboard": "key.keyboard.d:SHIFT",
+    "key_key.faunify.shoulder_mount": "key.keyboard.unknown",
+    "key_key.modernfix.config": "key.keyboard.unknown",
+    "key_key.exposure.camera_controls": "key.keyboard.unknown",
+    "key_supplementaries.keybind.quiver": "key.keyboard.unknown",
+    "key_key.curios.open.desc": "key.keyboard.unknown",
+    "key_iris.keybind.reload": "key.keyboard.unknown",
+    "key_iris.keybind.toggleShaders": "key.keyboard.k",
+    "key_iris.keybind.shaderPackSelection": "key.keyboard.unknown",
+    "key_framedblocks.key.update_cull": "key.keyboard.f9",
+    "key_framedblocks.key.wipe_cache": "key.keyboard.unknown",
+    "key_accessories.key.open_accessories_screen": "key.keyboard.unknown",
+    "key_key.libtooltips.expand": "key.keyboard.unknown",
+    "key_key.dynamic_fps.toggle_forced": "key.keyboard.unknown",
+    "key_key.dynamic_fps.toggle_disabled": "key.keyboard.unknown",
+    "key_key.epicfight.show_tooltip": "key.keyboard.unknown",
+    "key_key.epicfight.switch_mode": "key.keyboard.r",
+    "key_key.epicfight.dodge": "key.keyboard.left.alt",
+    "key_key.epicfight.guard": "key.mouse.right",
+    "key_key.epicfight.attack": "key.mouse.left",
+    "key_key.epicfight.weapon_innate_skill": "key.mouse.left",
+    "key_key.epicfight.mover_skill": "key.keyboard.space",
+    "key_key.epicfight.skill_gui": "key.keyboard.y",
+    "key_key.epicfight.lock_on": "key.keyboard.unknown",
+    "key_key.epicfight.lock_on_shift_left": "key.keyboard.unknown",
+    "key_key.epicfight.lock_on_shift_right": "key.keyboard.unknown",
+    "key_key.epicfight.lock_on_shift_freely": "key.keyboard.unknown",
+    "key_key.epicfight.config": "key.keyboard.unknown",
+    "key_key.epicfight.switch_vanilla_model_debug": "key.keyboard.unknown",
+    "key_key.plasmovoice.settings": "key.keyboard.v",
+    "key_key.tobacconistmod.smoke_mouth_item": "key.keyboard.h",
+    "key_key.scholar.toggle_book_tools": "key.keyboard.f1",
+    "key_key.scholar.import_book": "key.keyboard.f6",
+    "key_key.scholar.export_book": "key.keyboard.f7",
+    "key_key.scholar.insert_empty_page_left": "key.keyboard.insert:SHIFT",
+    "key_key.scholar.remove_page_left": "key.keyboard.delete:SHIFT",
+    "key_key.scholar.insert_empty_page_right": "key.keyboard.insert:ALT",
+    "key_key.scholar.remove_page_right": "key.keyboard.delete:ALT",
+    "key_key.cinematic.sit": "key.keyboard.unknown",
+    "key_key.cinematic.look": "key.keyboard.unknown",
+    "key_key.emotecraft.fastchoose": "key.keyboard.tab",
+    "key_key.emotecraft.stop": "key.keyboard.unknown",
+    "key_key.plonk.place": "key.keyboard.p",
+    "key_key.swem.horse.increment": "key.mouse.left",
+    "key_key.swem.horse.decrement": "key.mouse.right",
+    "key_key.swem.horse.toggle_saddlebag_and_bedroll": "key.keyboard.unknown",
+    "key_key.swem.horse.toggle_flight": "key.keyboard.unknown",
+    "key_key.swem.horse.toggle_wings": "key.keyboard.unknown",
+    "key_key.swem.horse.toggle_frost_walk": "key.keyboard.unknown",
+    "key_key.swem.horse.dive_flight": "key.keyboard.unknown",
+    "key_key.swem.horse.rise_flight": "key.keyboard.unknown",
+    "key_key.swem.horse.camera_lock": "key.mouse.middle",
+    "key_key.swem.horse.bite": "key.keyboard.unknown",
+    "key_key.swem.horse.kick": "key.keyboard.unknown",
+    "key_key.swem.horse.stomp": "key.keyboard.unknown",
+    "key_key.swem.horse.toggle_tank_controls": "key.keyboard.unknown",
+    "key_placebo.toggleTrails": "key.keyboard.unknown",
+    "key_placebo.toggleWings": "key.keyboard.unknown",
+    "key_key.stardew_fishing.minigame_button": "key.mouse.left",
+    "key_key.starcatcher.minigame_hit": "key.keyboard.space",
+    "key_key.starcatcher.expand_tournament": "key.keyboard.tab",
+    "key_key.starcatcher.open_guide": "key.keyboard.unknown",
+    "key_key.zoomin": "key.keyboard.v",
+    "key_key.centerzoom": "key.keyboard.b",
+    "key_key.zoomout": "key.keyboard.n",
+    "key_key.rollleft": "key.keyboard.g",
+    "key_key.rollcenter": "key.keyboard.h",
+    "key_key.rollright": "key.keyboard.j",
+    "key_key.point": "key.keyboard.p",
+    "key_key.startStop": "key.keyboard.u",
+    "key_key.clearPoint": "key.keyboard.delete",
+    "key_keybind.scene1": "key.keyboard.unknown",
+    "key_keybind.scene2": "key.keyboard.unknown",
+    "key_keybind.scene3": "key.keyboard.unknown",
+    "key_keybind.scenereset": "key.keyboard.unknown",
+    "key_keybind.questlog": "key.keyboard.unknown",
+    "key_axiom.keybind.context": "key.keyboard.left.alt",
+    "key_axiom.keybind.builder_tool_slot": "key.keyboard.0",
+    "key_axiom.keybind.orbit_camera": "key.keyboard.unknown",
+    "key_axiom.keybind.jump_to_block": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_editor_ui": "key.keyboard.right.shift",
+    "key_axiom.keybind.toggle_invisible_blocks": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_flight_speed_adjustment": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_no_clip_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_angel_placement_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_fast_place_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_infinite_reach_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_tinker_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_no_updates_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_force_place_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.toggle_replace_mode_cap": "key.keyboard.r",
+    "key_axiom.keybind.toggle_bulldozer_cap": "key.keyboard.unknown",
+    "key_axiom.keybind.nudge_with_scroll": "key.keyboard.unknown",
+    "key_axiom.keybind.nudge_forwards": "key.keyboard.unknown",
+    "key_axiom.keybind.nudge_backwards": "key.keyboard.unknown",
+    "key_genshinstrument.keymaps.transpose_up_modifier": "key.keyboard.left.shift",
+    "key_genshinstrument.keymaps.transpose_down_modifier": "key.keyboard.left.alt",
+    "key_evenmoreinstruments.keymaps.instrument_type_modifier": "key.keyboard.right.alt",
+    "key_evenmoreinstruments.keymaps.record": "key.keyboard.unknown",
+    "key_key.diet.open.desc": "key.keyboard.unknown",
+    "key_justzoom.keybinds.keybind.zoom": "key.keyboard.c",
+    "key_key.kaleidoscope_grilling.rack_swap": "key.keyboard.caps.lock",
+    "key_key.presencefootsteps.settings": "key.keyboard.unknown",
+    "key_key.pickup.item": "key.keyboard.unknown",
+    "key_key.signbuilder.toggle_grid": "key.keyboard.v",
+    "key_key.camping.open": "key.keyboard.b"
+  },
   "changes": {
     "added": [],
     "updated": [
-      "grafica del launcher"
+      "grafica del launcher",
+      "config/accessories.json5",
+      "config/all_the_clothes/wardrobe/eyes/.order.txt",
+      "config/all_the_clothes/wardrobe/eyes_2x2/.order.txt",
+      "config/all_the_clothes/wardrobe/skins/.order.txt",
+      "config/alltheleaks.json",
+      "config/amendments-client.toml",
+      "config/amendments-common.toml",
+      "config/appleskin-client.toml",
+      "config/apricityui-client.toml",
+      "config/axiom/axiom.json",
+      "config/axiom/imgui.ini",
+      "config/badoptimizations.txt",
+      "config/bakery.toml",
+      "config/bbs/settings/bbs.json",
+      "config/bbs/settings/keybinds.json",
+      "config/beachparty.toml",
+      "config/bettas_aquatics-common.toml",
+      "config/bettercombat/client.json5",
+      "config/bettercombat/fallback_compatibility.json",
+      "config/bettercombat/server.json5",
+      "config/blackboard-common.toml",
+      "config/brute_force_rendering_culling-client.toml",
+      "config/chaoscrafts_device_mod-client.toml",
+      "config/chatcolours-client.toml",
+      "config/chiselsandbits-client.toml",
+      "config/chiselsandbits-common.toml",
+      "config/cinematic-client.toml",
+      "config/citadel-common.toml",
+      "config/cmdcam-client.json",
+      "config/collegiohud-client.toml",
+      "config/com.yuushya/client_config.json",
+      "config/connector.json",
+      "config/continuity.json",
+      "config/CoroUtil/General.toml",
+      "config/cozycafe-common.toml",
+      "config/curios-client.toml",
+      "config/curios-common.toml",
+      "config/CustomNpcs.cfg",
+      "config/diet-client.toml",
+      "config/diet-server.toml",
+      "config/Dusty Decorations Config.toml",
+      "config/dynamic_fps.json",
+      "config/embeddium-mixins.properties",
+      "config/embeddium-options.json",
+      "config/emotecraft_emote_map.json",
+      "config/emotecraft.json",
+      "config/entity_model_features.json",
+      "config/entity_texture_features.json",
+      "config/entityculling.json",
+      "config/epicfight-client.toml",
+      "config/epicfight-common.toml",
+      "config/epicknights/armor.json5",
+      "config/epicknights/general.json5",
+      "config/epicknights/mobs_equipment.json5",
+      "config/epicknights/shields.json5",
+      "config/epicknights/weapons.json5",
+      "config/essential-mod-partner/config.json",
+      "config/etf_warnings.json",
+      "config/evenmore_instrument_configs.toml",
+      "config/everlastingskins-common.toml",
+      "config/exposure_polaroid-client.toml",
+      "config/exposure-client.toml",
+      "config/exposure-common.toml",
+      "config/fabric/indigo-renderer.properties",
+      "config/farmandcharm.toml",
+      "config/farmersdelight-client.toml",
+      "config/farmersdelight-common.toml",
+      "config/faunify-client.toml",
+      "config/faunify-common.toml",
+      "config/ferritecore-mixin.toml",
+      "config/flywheel-client.toml",
+      "config/forge-client.toml",
+      "config/framedblocks-client.toml",
+      "config/framedblocks-common.toml",
+      "config/fruitsdelight-common.toml",
+      "config/gbook-client.toml",
+      "config/good_backpacks/backpacks.json",
+      "config/handson_delight-book.properties",
+      "config/handson_delight.properties",
+      "config/herbalbrews.toml",
+      "config/hourglass-client.toml",
+      "config/immediatelyfast.json",
+      "config/immersive_eating.toml",
+      "config/immersive_melodies.json",
+      "config/instrument_configs.toml",
+      "config/inventory_particles.json5",
+      "config/itemphysic-client.json",
+      "config/iwannaskate-client.toml",
+      "config/iwannaskate-common.toml",
+      "config/justzoom/config.txt",
+      "config/kaleidoscope_cookery-client.toml",
+      "config/kaleidoscope_cookery-common.toml",
+      "config/kaleidoscope_grilling-common.toml",
+      "config/kaleidoscope_tavern-common.toml",
+      "config/konkrete/locals/de_de.local",
+      "config/konkrete/locals/en_us.local",
+      "config/konkrete/locals/pl_pl.local",
+      "config/konkrete/locals/pt_br.local",
+      "config/l2_configs/l2library-client.toml",
+      "config/l2_configs/l2library-common.toml",
+      "config/LauretteDisplay/client.yml",
+      "config/libtooltips-client.toml",
+      "config/livestock-overhaul-client.toml",
+      "config/livestock-overhaul-common.toml",
+      "config/livestock-overhaul-extras-client.toml",
+      "config/livestock-overhaul-extras-common.toml",
+      "config/livestock-overhaul-pets-client.toml",
+      "config/livestock-overhaul-pets-common.toml",
+      "config/meadow.toml",
+      "config/mighty_mail.server.toml",
+      "config/modernfix-common.toml",
+      "config/modernfix-mixins.properties",
+      "config/moonlight-client.toml",
+      "config/moonlight-common.toml",
+      "config/MouseTweaks.cfg",
+      "config/movingelevators-common.toml",
+      "config/msp-common.toml",
+      "config/oculus.properties",
+      "config/packetfixer.properties",
+      "config/particular-common.toml",
+      "config/patchouli-client.toml",
+      "config/pehkui-client.toml",
+      "config/pehkui-common.toml",
+      "config/perfectplushieapi-common.toml",
+      "config/plasmovoice/client.toml",
+      "config/playerrevive-client.json",
+      "config/polymorph-integrations.toml",
+      "config/ponder-client.toml",
+      "config/presencefootsteps/userconfig.json",
+      "config/proximitytextchat-common.toml",
+      "config/quicknick-common.toml",
+      "config/refurbished_furniture.client.toml",
+      "config/refurbished_furniture.server.toml",
+      "config/replaymod.json",
+      "config/rightclickharvest.json5",
+      "config/saturn-optimizations.toml",
+      "config/scholar-client.toml",
+      "config/scholar-common.toml",
+      "config/seamsandstitches-common.toml",
+      "config/selling_bin-client.toml",
+      "config/sereneseasons/fertility.toml",
+      "config/sereneseasons/seasons.toml",
+      "config/skinlayers.json",
+      "config/sodiumdynamiclights-client.toml",
+      "config/sound_physics_remastered/occlusion.properties",
+      "config/sound_physics_remastered/reflectivity.properties",
+      "config/sound_physics_remastered/sound_rates.properties",
+      "config/sound_physics_remastered/soundphysics.properties",
+      "config/spark/config.json",
+      "config/starcatcher-client.toml",
+      "config/stardew_fishing-client.toml",
+      "config/supplementaries-client.toml",
+      "config/supplementaries-common.toml",
+      "config/swem/swem-client.toml",
+      "config/swem/swem-common.toml",
+      "config/swem/swem-recipe-control.toml",
+      "config/swemcull-client.toml",
+      "config/terrablender.toml",
+      "config/tinymultiblocklib-client.toml",
+      "config/tobacconistmod-client.toml",
+      "config/tobacconistmod-common.toml",
+      "config/transition.json",
+      "config/trender.json",
+      "config/vinery.toml",
+      "config/voicechat/category-volumes.properties",
+      "config/voicechat/translations.properties",
+      "config/voicechat/voicechat-client.properties",
+      "config/voicechat/voicechat-server.properties",
+      "config/voicechat-client.toml",
+      "config/waterframes-client.toml",
+      "config/watut-client.toml",
+      "config/watut-common.toml",
+      "config/watut-item-arm-adjustments.json",
+      "config/watut-server.toml",
+      "config/wildernature.toml",
+      "config/WildfireGender/client.toml",
+      "config/windy-config.toml",
+      "config/worldedit/worldedit.properties",
+      "emotes/Admire.emotecraft",
+      "emotes/Apologize.emotecraft",
+      "emotes/Arms akimbo.emotecraft",
+      "emotes/Be sad.emotecraft",
+      "emotes/Blow kiss.emotecraft",
+      "emotes/Bored sit.emotecraft",
+      "emotes/Bow.emotecraft",
+      "emotes/Combat stance with a sword.emotecraft",
+      "emotes/cool sit.emotecraft",
+      "emotes/Cry.emotecraft",
+      "emotes/Dramatic lay.emotecraft",
+      "emotes/Fatigue.emotecraft",
+      "emotes/Fold hands in front.emotecraft",
+      "emotes/Formal greeting.emotecraft",
+      "emotes/Hands behind the back.emotecraft",
+      "emotes/Handstand push-ups.emotecraft",
+      "emotes/Headpat.emotecraft",
+      "emotes/Hello.emotecraft",
+      "emotes/Hug.emotecraft",
+      "emotes/json_export/cool sit.json",
+      "emotes/json_export/cool sit.png",
+      "emotes/json_export/Dramatic lay.json",
+      "emotes/json_export/Dramatic lay.png",
+      "emotes/json_export/HandBack.json",
+      "emotes/json_export/HandBack.png",
+      "emotes/json_export/Handstand push-ups.json",
+      "emotes/json_export/Handstand push-ups.png",
+      "emotes/json_export/Headpat.json",
+      "emotes/json_export/Headpat.png",
+      "emotes/json_export/Hug.json",
+      "emotes/json_export/Hug.png",
+      "emotes/json_export/Jumping Jacks.json",
+      "emotes/json_export/lean.json",
+      "emotes/json_export/lean.png",
+      "emotes/json_export/Read a book.json",
+      "emotes/json_export/Read a book.png",
+      "emotes/json_export/Rest.json",
+      "emotes/json_export/Rest.png",
+      "emotes/json_export/Sitting with knees to the chest.json",
+      "emotes/json_export/Sitting with knees to the chest.png",
+      "emotes/json_export/Stretching.json",
+      "emotes/json_export/Stretching.png",
+      "emotes/json_export/The shepherd is sleeping.json",
+      "emotes/json_export/The shepherd is sleeping.png",
+      "emotes/json_export/Thinking.json",
+      "emotes/json_export/Thinking.png",
+      "emotes/Jumping Jacks.emotecraft",
+      "emotes/Kneel down on one knee.emotecraft",
+      "emotes/Lay on your belly.emotecraft",
+      "emotes/lean.emotecraft",
+      "emotes/Lie with hands behind a head.emotecraft",
+      "emotes/Point directly.emotecraft",
+      "emotes/Pray.emotecraft",
+      "emotes/Read a book.emotecraft",
+      "emotes/Rest.emotecraft",
+      "emotes/Shake the dust off.emotecraft",
+      "emotes/Shepherd is sleeping.emotecraft",
+      "emotes/Shrug shoulders.emotecraft",
+      "emotes/Shy Nervous.emotecraft",
+      "emotes/Sit Adorably.emotecraft",
+      "emotes/Sit elegantly.emotecraft",
+      "emotes/Sit like a boss.emotecraft",
+      "emotes/Sit on the throne.emotecraft",
+      "emotes/Sit relaxed.emotecraft",
+      "emotes/Sit suggestively.emotecraft",
+      "emotes/Sit with hands on knees.emotecraft",
+      "emotes/Sit with swords.emotecraft",
+      "emotes/Sitting with knees to the chest.emotecraft",
+      "emotes/Sleep.emotecraft",
+      "emotes/Stretch out.emotecraft",
+      "emotes/Stretching.emotecraft",
+      "emotes/Take offense.emotecraft",
+      "emotes/Tedious sit.emotecraft",
+      "emotes/Thinking.emotecraft",
+      "emotes/Tilt head.emotecraft",
+      "tasti e opzioni (164)"
     ],
-    "removed": []
+    "removed": [
+      "collegio_hud-forge-1.20.1-2.4.3.jar",
+      "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+      "FA+Player-v1.1.zip"
+    ]
   },
-  "publishedAt": "2026-12-22T10:43:48.406Z"
+  "publishedAt": "2026-12-22T19:26:44.815Z"
 }
