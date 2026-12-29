@@ -1,6 +1,6 @@
 {
   "name": "Collegio San Laurette",
-  "version": "5f0e05c45887",
+  "version": "079c2a4012cd",
   "minecraft": "1.20.1",
   "forge": "47.4.10",
   "files": [
@@ -190,10 +190,10 @@
     },
     {
       "dir": "mods",
-      "name": "collegio_hud-forge-1.20.1-2.4.5.jar",
-      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/0910470c46b345e9f65e0211c9b460b8d1f818e8.jar",
-      "sha1": "0910470c46b345e9f65e0211c9b460b8d1f818e8",
-      "size": 18226262,
+      "name": "collegio_hud-forge-1.20.1-2.4.6.jar",
+      "url": "https://github.com/irynareloaded-web/collegio-modpack/releases/download/modpack/b3c6c494d5c3eb8c032263cba9b256e562a48038.jar",
+      "sha1": "b3c6c494d5c3eb8c032263cba9b256e562a48038",
+      "size": 18232925,
       "required": true
     },
     {
@@ -3378,15 +3378,10 @@
   },
   "changes": {
     "added": [],
-    "updated": [
-      "config/proximitytextchat-common.toml",
-      "config/sound_physics_remastered/reflectivity.properties",
-      "config/sound_physics_remastered/soundphysics.properties"
-    ],
+    "updated": [],
     "removed": [
-      "CMDCam_FORGE_v2.2.1_mc1.20.1.jar",
-      "collegio_hud-forge-1.20.1-2.4.4.jar"
+      "collegio_hud-forge-1.20.1-2.4.5.jar"
     ]
   },
-  "publishedAt": "2026-12-23T09:28:04.969Z"
+  "publishedAt": "2026-12-29T21:01:46.324Z"
 }
